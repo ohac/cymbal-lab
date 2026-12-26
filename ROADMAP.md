@@ -17,7 +17,8 @@
 | **CY6b** | **Hertz Contact, Hammering & Stochastic DSP** | 双方向 Hertz 接触、仮想ハンマリング済みモード、確率的 DSP A〜E、Independent OU Modal Drift、Ride / Crash 主要 Preset | **完了** |
 | **CY6c** | **Hi-Hat, Brush/Mallet, Sizzle & External/SAV** | Hi-Hat Dual Shell・改良 Pedal Chick、Brush / Mallet、Rivet / Chain Sizzle、外部オーディオ励振、Full 非線形 SAV オプション | **完了（14 良い / 0 普通 / 0 不自然 / 7 未評価）** |
 | **CY6d** | **SIMD Optimization, WASM & Final Verification** | Safe Rust `f64` / ハイブリッド `f32` バックエンド、`wasm32-unknown-unknown` Scalar/SIMD128 実動検証、Nix 検証、数値契約最終検証、CY7 引き継ぎ文書、試聴合格（`D01/D06/D11/D12` 差なし、`D04` 軽微差で問題なし、他7件未評価） | **完了（CY6 全体完了）** |
-| **CY7** | **Functone WASM Plugin Integration** | 事前計算モード埋め込み、外部ファイル非依存化、Q4.28 Planar Audio変換、明示的パラメータSchema、決定的Seed、連続打撃ステート保持のPlugin ABI確認と統合（推奨既定Backend: `f32`、`f64` / `f64-ref` 維持） | 次フェーズ（未着手） |
+| **CY7a** | **Functone ABI v1 Cymbalium Plugin** | `cymbalium-functone` Adapter（外部依存0、compile-time資産埋め込み、Q4.28）、実Functone Wasmtime Host 統合検証（`plate-32`/`plate-128` SIMD128 が既定 `10M` Fuel で Project `render`/`stems`/Exact Range 通過、512 mode Ride/Crash が `--fuel 60M` で `SNR 116–121.5 dB`）、CY7b 要件整理 | **完了（試聴待ち）** |
+| **CY7b** | **General Physical-Modeling ABI Extensions** | 設定可能 Fuel、楽器単位永続インスタンス・Module 再利用、Sample Offset イベント、連続 Pedal/Choke、Audio Input、Latency/Tail 報告、共有 Asset | 次フェーズ（未着手） |
 
 ## CY1からのフィードバックによる修正案
 
