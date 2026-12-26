@@ -59,8 +59,8 @@
 
 ## 集計と研究上の位置付け
 
-- **合計**: **良い 24 / 普通 5 / 不自然 2**
-- **シンバル演奏系（26 本）**: 良い 22 / 普通 4 / **不自然 0**。Ride の確率的処理（弱・中・強・Givens のみ・Minimal-Hertz・Light・Restrikes）、16"/18" Crash の線形＋確率的処理、Hi-Hat Pedal Chick 改善（H02・H03・H04・H05）、Mallet（Soft Felt Hertz / Hard Rubber / Smooth Pulse / Crash Swell）、Brush（Sweep/Swirl / Hi-Hat Groove）、組み合わせ軽量版 M01 のいずれも「良い」評価を獲得。
+- **合計**: **良い 23 / 普通 6 / 不自然 2**（集計訂正済み：Ride 7/1/0, Crash 3/1/0, Hi-Hat 4/1/0, Brush/Mallet 6/2/0, 外部励振 2/1/2, 組み合わせ 1/0/0）
+- **シンバル演奏系（26 本）**: 良い 21 / 普通 5 / **不自然 0**。Ride の確率的処理（弱・中・強・Givens のみ・Minimal-Hertz・Light・Restrikes）、16"/18" Crash の線形＋確率的処理、Hi-Hat Pedal Chick 改善（H02・H03・H04・H05）、Mallet（Soft Felt Hertz / Hard Rubber / Smooth Pulse / Crash Swell）、Brush（Sweep/Swirl / Hi-Hat Groove）、組み合わせ軽量版 M01 のいずれも「良い」評価を獲得。
 - **外部励振（E02・E05）**: シンセ的な音色は通常のシンバル演奏とは異なる **Resonator Effect** として利用可能であるため、必ずしも修正対象とせず保持する。
 - **補足実験の焦点**:
   1. アブレーションで自己相関・包絡変調が最も低下した C1 Independent OU Modal Drift の単独試聴（R03・R05 は自己相関が低下していなくても「良い」評価を得たため、自己相関のみを採否基準としない）。
