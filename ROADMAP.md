@@ -15,9 +15,9 @@
 | **CY5.5** | **External Excitation and Stochastic Dynamics** | 任意 PCM/WAV による外部オーディオ励振（汎用 Modal Resonator / サイドチェイン用途）、確率的ダイナミクス A〜E（ノイズ励振・打撃変動・独立 OU モードドリフト・保存系 Givens 拡散・高域シマー）、Hi-Hat Pedal Chick 改善、共通 Exciter 体系（Stick / Mallet / Brush）、最終補足実験（独立 OU・Sizzle・Brush Ride） | **正式完了（Python 研究完了）** |
 | **CY6a** | **Cymbalium Repository & Rust DSP Foundation** | 独立 Rust リポジトリ `cymbalium` 作成、Workspace / Nix `flake.nix`、モードデータ形式（`CMYM` v1）と変換ツール、`f64` スカラー線形モーダル共振器・基本一方向励振・最小 CLI・Python 参照実装比較・ライセンス／来歴整理 | **完了** |
 | **CY6b** | **Hertz Contact, Hammering & Stochastic DSP** | 双方向 Hertz 接触、仮想ハンマリング済みモード、確率的 DSP A〜E、Independent OU Modal Drift、Ride / Crash 主要 Preset | **完了** |
-| **CY6c** | **Hi-Hat, Brush/Mallet, Sizzle & External/SAV** | Hi-Hat Dual Shell・改良 Pedal Chick、Brush / Mallet、Rivet / Chain Sizzle、外部オーディオ励振、Full 非線形 SAV オプション | **完了（試聴待ち）** |
-| **CY6d** | **SIMD Optimization, WASM & Final Verification** | `f32` / SIMD 最適化、Native / WASM 対応、性能測定、数値契約最終検証、CLI・Preset・ドキュメント整備 | 次フェーズ |
-| **CY7** | **Functone WASM Plugin Integration** | 事前計算モード埋め込み、外部ファイル非依存化、Q4.28 Planar Audio変換、明示的パラメータSchema、決定的Seed、連続打撃ステート保持のPlugin ABI確認と統合（打楽器音源＋オーディオ入力付き Resonator Effect 展開を検討） | 未着手 |
+| **CY6c** | **Hi-Hat, Brush/Mallet, Sizzle & External/SAV** | Hi-Hat Dual Shell・改良 Pedal Chick、Brush / Mallet、Rivet / Chain Sizzle、外部オーディオ励振、Full 非線形 SAV オプション | **完了（14 良い / 0 普通 / 0 不自然 / 7 未評価）** |
+| **CY6d** | **SIMD Optimization, WASM & Final Verification** | Safe Rust `f64` / ハイブリッド `f32` バックエンド、`wasm32-unknown-unknown` Scalar/SIMD128 実動検証、性能測定、数値契約最終検証、CLI・Preset・Nix 整備、CY7 引き継ぎ文書 | **完了（D01–D12 試聴待ち）** |
+| **CY7** | **Functone WASM Plugin Integration** | 事前計算モード埋め込み、外部ファイル非依存化、Q4.28 Planar Audio変換、明示的パラメータSchema、決定的Seed、連続打撃ステート保持のPlugin ABI確認と統合（打楽器音源＋オーディオ入力付き Resonator Effect 展開を検討） | 次フェーズ（CY6d 試聴後） |
 
 ## CY1からのフィードバックによる修正案
 
