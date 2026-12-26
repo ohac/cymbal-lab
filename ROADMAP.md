@@ -16,8 +16,8 @@
 | **CY6a** | **Cymbalium Repository & Rust DSP Foundation** | 独立 Rust リポジトリ `cymbalium` 作成、Workspace / Nix `flake.nix`、モードデータ形式（`CMYM` v1）と変換ツール、`f64` スカラー線形モーダル共振器・基本一方向励振・最小 CLI・Python 参照実装比較・ライセンス／来歴整理 | **完了** |
 | **CY6b** | **Hertz Contact, Hammering & Stochastic DSP** | 双方向 Hertz 接触、仮想ハンマリング済みモード、確率的 DSP A〜E、Independent OU Modal Drift、Ride / Crash 主要 Preset | **完了** |
 | **CY6c** | **Hi-Hat, Brush/Mallet, Sizzle & External/SAV** | Hi-Hat Dual Shell・改良 Pedal Chick、Brush / Mallet、Rivet / Chain Sizzle、外部オーディオ励振、Full 非線形 SAV オプション | **完了（14 良い / 0 普通 / 0 不自然 / 7 未評価）** |
-| **CY6d** | **SIMD Optimization, WASM & Final Verification** | Safe Rust `f64` / ハイブリッド `f32` バックエンド、`wasm32-unknown-unknown` Scalar/SIMD128 実動検証、性能測定、数値契約最終検証、CLI・Preset・Nix 整備、CY7 引き継ぎ文書 | **完了（D01–D12 試聴待ち）** |
-| **CY7** | **Functone WASM Plugin Integration** | 事前計算モード埋め込み、外部ファイル非依存化、Q4.28 Planar Audio変換、明示的パラメータSchema、決定的Seed、連続打撃ステート保持のPlugin ABI確認と統合（打楽器音源＋オーディオ入力付き Resonator Effect 展開を検討） | 次フェーズ（CY6d 試聴後） |
+| **CY6d** | **SIMD Optimization, WASM & Final Verification** | Safe Rust `f64` / ハイブリッド `f32` バックエンド、`wasm32-unknown-unknown` Scalar/SIMD128 実動検証、Nix 検証、数値契約最終検証、CY7 引き継ぎ文書、試聴合格（`D01/D06/D11/D12` 差なし、`D04` 軽微差で問題なし、他7件未評価） | **完了（CY6 全体完了）** |
+| **CY7** | **Functone WASM Plugin Integration** | 事前計算モード埋め込み、外部ファイル非依存化、Q4.28 Planar Audio変換、明示的パラメータSchema、決定的Seed、連続打撃ステート保持のPlugin ABI確認と統合（推奨既定Backend: `f32`、`f64` / `f64-ref` 維持） | 次フェーズ（未着手） |
 
 ## CY1からのフィードバックによる修正案
 
