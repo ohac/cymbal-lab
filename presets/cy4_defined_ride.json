@@ -1,0 +1,88 @@
+{
+  "name": "cy4_defined_ride",
+  "description": "CY4 Defined Ride: crisper tip articulation, controlled tighter wash, clear rhythmic stick ping. Not a clone of any specific commercial cymbal.",
+  "base_shell_preset": "presets/cy2_shell_variable_thickness.json",
+  "mode_count": 512,
+  "radiation": {
+    "mic_distance_m": 0.7,
+    "mic_elevation_deg": 58.0,
+    "rim_bypass_path_scale": 1.4,
+    "nearfield_weight": 1.0,
+    "high_freq_rolloff_hz": 15500.0,
+    "high_freq_order": 2.2,
+    "air_speed_m_s": 343.0,
+    "n_r_quad": 24,
+    "n_th_quad": 36
+  },
+  "damping": {
+    "base_decay_rate": 0.8068,
+    "mid_decay_slope": 0.2328,
+    "mid_decay_exponent": 0.95,
+    "hf_decay_slope": 1.1489,
+    "hf_decay_exponent": 3.2,
+    "low_freq_stand_boost": 1.2506,
+    "low_freq_stand_hz": 280.0,
+    "mount_energy_coeff": 6.5,
+    "bell_collar_damping": 0.55,
+    "bending_strain_coeff": 0.1,
+    "mode_decay_variation": 0.15,
+    "max_variation_sigma": 0.42,
+    "seed": 42
+  },
+  "hammering": {
+    "num_dimples": 22,
+    "thickness_perturb_std": 0.036,
+    "stiffness_prestress_std": 0.058,
+    "dimple_width_norm": 0.07,
+    "block_size": 48,
+    "max_perturbed_modes": 256,
+    "seed": 777
+  },
+  "hertz_stick": {
+    "stick_mass_kg": 0.0202,
+    "contact_stiffness_base": 105000000.0,
+    "restitution_coeff": 0.66,
+    "max_impact_velocity_m_s": 5.8,
+    "velocity_exponent": 1.18,
+    "substeps": 4,
+    "max_contact_window_ms": 8.0,
+    "clearance_m": 0.00025
+  },
+  "nonlinear": {
+    "n_coupled_modes": 64,
+    "strain_rank": 24,
+    "max_strain_harmonic": 6,
+    "n_radial_basis": 4,
+    "relaxation_factor": 0.65,
+    "include_quadratic": true,
+    "include_cubic": true,
+    "oversample": 2,
+    "physical_impulse_scale": 0.115,
+    "sav_shift_c0": 5.0
+  },
+  "bell_radius_norm": 0.19,
+  "bow_radius_norm": 0.58,
+  "edge_radius_norm": 0.94,
+  "stick_hardness_scale": 1.18,
+  "bell_hardness_scale": 1.08,
+  "light_contact_time_ms": 0.22,
+  "reference_impulse_scale": 0.115,
+  "output_gain": 7.0,
+  "bell_level_trim_db": 0.0,
+  "high_shelf_tilt_db_per_dec": 1.5,
+  "phase": "CY4",
+  "parameter_classification": {
+    "physical_calibration": [
+      "radiation (3D Fresnel near-field mic distance, off-axis elevation, rim bypass path)",
+      "damping (internal loss, thermoelastic/viscous mid+HF slopes, mount & bell collar loss)",
+      "hammering (virtual 2D thickness & prestress modal-subspace perturbation)",
+      "hertz_stick (effective stick mass, Hertz contact stiffness, restitution, impact velocity curve)",
+      "nonlinear (von Karman + curved shell sparse modal coupling, SAV exact damped pre-warp)"
+    ],
+    "musical_tone_shaping": [
+      "bell_level_trim_db (0.0 dB for pure physical Natural Ride)",
+      "high_shelf_tilt_db_per_dec (0.0 for pure physical Natural Ride)",
+      "stick_hardness_scale / bell_hardness_scale"
+    ]
+  }
+}

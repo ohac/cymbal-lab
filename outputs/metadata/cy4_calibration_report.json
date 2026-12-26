@@ -1,0 +1,456 @@
+{
+  "runtime": {
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "blas_build_name": "blas",
+    "used_threadpoolctl": true,
+    "threadpools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "prefix": "libgomp",
+        "num_threads": 1,
+        "filepath": "/nix/store/4xqn7w1bzyqq6sbdwsa2kq6718vj9f6g-gcc-16.2.0-lib/lib/libgomp.so.1.0.0"
+      }
+    ],
+    "openblas_direct_num_threads": null,
+    "os_threads": 1,
+    "rss_mb": 137.0,
+    "peak_rss_mb": 137.0
+  },
+  "search_summary": {
+    "stage_a1_damping_evals": 296,
+    "stage_a1_damping_time_s": 2.69,
+    "stage_a1_final_log_t60_mse": 0.0484,
+    "stage_a2_radiation_trials": 18,
+    "stage_a2_radiation_time_s": 19.03,
+    "stage_b_hertz_trials": 9,
+    "stage_b_hertz_time_s": 7.22,
+    "stage_b_nl_trials": 3,
+    "total_calibration_time_s": 78.52
+  },
+  "best_damping": {
+    "base_decay_rate": 0.6303,
+    "mid_decay_slope": 0.1908,
+    "mid_decay_exponent": 0.95,
+    "hf_decay_slope": 1.1489,
+    "hf_decay_exponent": 3.2,
+    "low_freq_stand_boost": 0.9264,
+    "low_freq_stand_hz": 280.0,
+    "mount_energy_coeff": 6.5,
+    "bell_collar_damping": 0.55,
+    "bending_strain_coeff": 0.1,
+    "mode_decay_variation": 0.18,
+    "max_variation_sigma": 0.42,
+    "seed": 42
+  },
+  "radiation_grid_top5": [
+    {
+      "mic_distance_m": 0.9,
+      "mic_elevation_deg": 58.0,
+      "rim_bypass_path_scale": 1.4,
+      "train_spec_rmse_db": 10.22,
+      "holdout_spec_rmse_db": 11.44,
+      "light_bell_minus_bow_rms_db": -1.41,
+      "bow_centroid_hz": 2900.6,
+      "score": 11.065
+    },
+    {
+      "mic_distance_m": 0.65,
+      "mic_elevation_deg": 58.0,
+      "rim_bypass_path_scale": 1.4,
+      "train_spec_rmse_db": 10.52,
+      "holdout_spec_rmse_db": 11.72,
+      "light_bell_minus_bow_rms_db": -1.34,
+      "bow_centroid_hz": 2919.4,
+      "score": 11.339
+    },
+    {
+      "mic_distance_m": 0.65,
+      "mic_elevation_deg": 38.0,
+      "rim_bypass_path_scale": 2.1,
+      "train_spec_rmse_db": 9.59,
+      "holdout_spec_rmse_db": 10.63,
+      "light_bell_minus_bow_rms_db": -4.21,
+      "bow_centroid_hz": 2729.4,
+      "score": 11.414
+    },
+    {
+      "mic_distance_m": 0.45,
+      "mic_elevation_deg": 58.0,
+      "rim_bypass_path_scale": 1.4,
+      "train_spec_rmse_db": 11.14,
+      "holdout_spec_rmse_db": 12.24,
+      "light_bell_minus_bow_rms_db": -2.29,
+      "bow_centroid_hz": 2915.3,
+      "score": 12.288
+    },
+    {
+      "mic_distance_m": 0.9,
+      "mic_elevation_deg": 58.0,
+      "rim_bypass_path_scale": 2.1,
+      "train_spec_rmse_db": 11.18,
+      "holdout_spec_rmse_db": 12.26,
+      "light_bell_minus_bow_rms_db": -4.06,
+      "bow_centroid_hz": 2622.9,
+      "score": 12.947
+    }
+  ],
+  "hertz_grid_top5": [
+    {
+      "stick_mass_kg": 0.023,
+      "contact_stiffness_base": 60000000.0,
+      "bow_med_centroid_hz": 3070.5,
+      "bow_hard_centroid_hz": 3462.6,
+      "bow_hard_impulse_ns": 0.1939,
+      "bow_med_contact_ms": 1.708,
+      "bow_med_bounces": 2,
+      "bell_med_contact_ms": 0.542,
+      "bell_minus_bow_rms_db": 1.96,
+      "edge_minus_bow_rms_db": 4.02,
+      "spec_rmse_db": 5.28,
+      "score": 5.914
+    },
+    {
+      "stick_mass_kg": 0.019,
+      "contact_stiffness_base": 60000000.0,
+      "bow_med_centroid_hz": 3085.3,
+      "bow_hard_centroid_hz": 3495.1,
+      "bow_hard_impulse_ns": 0.1544,
+      "bow_med_contact_ms": 1.557,
+      "bow_med_bounces": 2,
+      "bell_med_contact_ms": 0.5,
+      "bell_minus_bow_rms_db": 2.02,
+      "edge_minus_bow_rms_db": 4.22,
+      "spec_rmse_db": 5.35,
+      "score": 5.982
+    },
+    {
+      "stick_mass_kg": 0.023,
+      "contact_stiffness_base": 100000000.0,
+      "bow_med_centroid_hz": 3376.3,
+      "bow_hard_centroid_hz": 3759.3,
+      "bow_hard_impulse_ns": 0.1926,
+      "bow_med_contact_ms": 1.661,
+      "bow_med_bounces": 2,
+      "bell_med_contact_ms": 0.453,
+      "bell_minus_bow_rms_db": 2.79,
+      "edge_minus_bow_rms_db": 3.67,
+      "spec_rmse_db": 5.44,
+      "score": 6.248
+    },
+    {
+      "stick_mass_kg": 0.023,
+      "contact_stiffness_base": 35000000.0,
+      "bow_med_centroid_hz": 2692.5,
+      "bow_hard_centroid_hz": 3101.5,
+      "bow_hard_impulse_ns": 0.1947,
+      "bow_med_contact_ms": 1.76,
+      "bow_med_bounces": 2,
+      "bell_med_contact_ms": 0.661,
+      "bell_minus_bow_rms_db": 0.83,
+      "edge_minus_bow_rms_db": 4.14,
+      "spec_rmse_db": 5.67,
+      "score": 6.6
+    },
+    {
+      "stick_mass_kg": 0.019,
+      "contact_stiffness_base": 100000000.0,
+      "bow_med_centroid_hz": 3422.4,
+      "bow_hard_centroid_hz": 3822.7,
+      "bow_hard_impulse_ns": 0.1539,
+      "bow_med_contact_ms": 1.526,
+      "bow_med_bounces": 3,
+      "bell_med_contact_ms": 0.417,
+      "bell_minus_bow_rms_db": 2.66,
+      "edge_minus_bow_rms_db": 3.63,
+      "spec_rmse_db": 5.91,
+      "score": 6.722
+    }
+  ],
+  "nonlinear_trials": [
+    {
+      "relaxation_factor": 0.7,
+      "soft_peak_v_nl_ratio": 0.00184,
+      "hard_peak_v_nl_ratio": 0.00829,
+      "hard_energy_err": 4.0502323717106486e-14,
+      "hard_peak_dbfs": -25.54,
+      "hard_impulse_ns": 0.1939
+    },
+    {
+      "relaxation_factor": 0.9,
+      "soft_peak_v_nl_ratio": 0.00237,
+      "hard_peak_v_nl_ratio": 0.01061,
+      "hard_energy_err": 6.312866895896718e-14,
+      "hard_peak_dbfs": -25.56,
+      "hard_impulse_ns": 0.1939
+    },
+    {
+      "relaxation_factor": 1.15,
+      "soft_peak_v_nl_ratio": 0.00303,
+      "hard_peak_v_nl_ratio": 0.01349,
+      "hard_energy_err": 3.1308636239124605e-14,
+      "hard_peak_dbfs": -25.58,
+      "hard_impulse_ns": 0.1939
+    }
+  ],
+  "chosen_relaxation_factor": 0.9,
+  "bell_bow_edge_decomposition": {
+    "0_cy3_baseline_exact": {
+      "bow": {
+        "peak_dbfs": -28.6,
+        "rms_dbfs": -56.69,
+        "centroid_hz": 4770.4,
+        "wash_centroid_hz": 4298.3,
+        "flux": 0.348,
+        "tail_r": 0.163,
+        "tail_mod_pct": 10.2,
+        "impulse_ns": 0.0462,
+        "peak_force_n": 279.1,
+        "contact_ms": 0.568,
+        "bounces": 2,
+        "peak_v_nl_ratio": null
+      },
+      "bell": {
+        "peak_dbfs": -25.72,
+        "rms_dbfs": -48.14,
+        "centroid_hz": 4399.8,
+        "wash_centroid_hz": 4043.3,
+        "flux": 0.266,
+        "tail_r": 0.407,
+        "tail_mod_pct": 6.5,
+        "impulse_ns": 0.0656,
+        "peak_force_n": 467.6,
+        "contact_ms": 0.234,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "edge": {
+        "peak_dbfs": -27.46,
+        "rms_dbfs": -58.67,
+        "centroid_hz": 4710.8,
+        "wash_centroid_hz": 4126.1,
+        "flux": 0.355,
+        "tail_r": 0.329,
+        "tail_mod_pct": 9.6,
+        "impulse_ns": 0.0467,
+        "peak_force_n": 289.4,
+        "contact_ms": 0.375,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "bell_minus_bow_peak_db": 2.88,
+      "bell_minus_bow_rms_db": 8.55,
+      "edge_minus_bow_peak_db": 1.14,
+      "edge_minus_bow_rms_db": -1.98
+    },
+    "1_plus_fresnel_offaxis_radiation": {
+      "bow": {
+        "peak_dbfs": -26.95,
+        "rms_dbfs": -49.25,
+        "centroid_hz": 4017.3,
+        "wash_centroid_hz": 4011.1,
+        "flux": 0.316,
+        "tail_r": 0.622,
+        "tail_mod_pct": 13.8,
+        "impulse_ns": 0.0495,
+        "peak_force_n": 300.1,
+        "contact_ms": 0.896,
+        "bounces": 3,
+        "peak_v_nl_ratio": null
+      },
+      "bell": {
+        "peak_dbfs": -24.13,
+        "rms_dbfs": -45.96,
+        "centroid_hz": 3399.4,
+        "wash_centroid_hz": 3371.5,
+        "flux": 0.245,
+        "tail_r": 0.752,
+        "tail_mod_pct": 15.4,
+        "impulse_ns": 0.0623,
+        "peak_force_n": 529.2,
+        "contact_ms": 0.203,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "edge": {
+        "peak_dbfs": -22.33,
+        "rms_dbfs": -45.88,
+        "centroid_hz": 4915.9,
+        "wash_centroid_hz": 4479.7,
+        "flux": 0.319,
+        "tail_r": 0.594,
+        "tail_mod_pct": 9.7,
+        "impulse_ns": 0.0382,
+        "peak_force_n": 190.2,
+        "contact_ms": 0.542,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "bell_minus_bow_peak_db": 2.82,
+      "bell_minus_bow_rms_db": 3.29,
+      "edge_minus_bow_peak_db": 4.62,
+      "edge_minus_bow_rms_db": 3.37
+    },
+    "2_plus_cy4_damping_and_collar": {
+      "bow": {
+        "peak_dbfs": -27.09,
+        "rms_dbfs": -48.08,
+        "centroid_hz": 4112.1,
+        "wash_centroid_hz": 4429.7,
+        "flux": 0.306,
+        "tail_r": 0.48,
+        "tail_mod_pct": 6.1,
+        "impulse_ns": 0.0446,
+        "peak_force_n": 294.5,
+        "contact_ms": 0.583,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "bell": {
+        "peak_dbfs": -22.07,
+        "rms_dbfs": -44.82,
+        "centroid_hz": 3532.3,
+        "wash_centroid_hz": 3693.2,
+        "flux": 0.242,
+        "tail_r": 0.871,
+        "tail_mod_pct": 16.1,
+        "impulse_ns": 0.0623,
+        "peak_force_n": 529.1,
+        "contact_ms": 0.203,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "edge": {
+        "peak_dbfs": -22.55,
+        "rms_dbfs": -44.98,
+        "centroid_hz": 4817.7,
+        "wash_centroid_hz": 4936.9,
+        "flux": 0.315,
+        "tail_r": 0.306,
+        "tail_mod_pct": 5.4,
+        "impulse_ns": 0.0418,
+        "peak_force_n": 189.8,
+        "contact_ms": 0.547,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "bell_minus_bow_peak_db": 5.02,
+      "bell_minus_bow_rms_db": 3.26,
+      "edge_minus_bow_peak_db": 4.54,
+      "edge_minus_bow_rms_db": 3.1
+    },
+    "3_plus_hertz_wood_stick_mass_stiffness": {
+      "bow": {
+        "peak_dbfs": -31.34,
+        "rms_dbfs": -51.13,
+        "centroid_hz": 3070.5,
+        "wash_centroid_hz": 3302.9,
+        "flux": 0.343,
+        "tail_r": 0.592,
+        "tail_mod_pct": 10.1,
+        "impulse_ns": 0.1176,
+        "peak_force_n": 181.4,
+        "contact_ms": 1.708,
+        "bounces": 2,
+        "peak_v_nl_ratio": null
+      },
+      "bell": {
+        "peak_dbfs": -29.09,
+        "rms_dbfs": -49.45,
+        "centroid_hz": 2198.5,
+        "wash_centroid_hz": 2178.0,
+        "flux": 0.271,
+        "tail_r": 0.862,
+        "tail_mod_pct": 17.0,
+        "impulse_ns": 0.1238,
+        "peak_force_n": 480.8,
+        "contact_ms": 0.474,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "edge": {
+        "peak_dbfs": -26.77,
+        "rms_dbfs": -47.11,
+        "centroid_hz": 3818.3,
+        "wash_centroid_hz": 4000.1,
+        "flux": 0.344,
+        "tail_r": 0.615,
+        "tail_mod_pct": 9.2,
+        "impulse_ns": 0.065,
+        "peak_force_n": 135.6,
+        "contact_ms": 0.734,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "bell_minus_bow_peak_db": 2.25,
+      "bell_minus_bow_rms_db": 1.68,
+      "edge_minus_bow_peak_db": 4.57,
+      "edge_minus_bow_rms_db": 4.02
+    },
+    "4_plus_bell_shoulder_position_compliance": {
+      "bow": {
+        "peak_dbfs": -31.34,
+        "rms_dbfs": -51.13,
+        "centroid_hz": 3070.5,
+        "wash_centroid_hz": 3302.9,
+        "flux": 0.343,
+        "tail_r": 0.592,
+        "tail_mod_pct": 10.1,
+        "impulse_ns": 0.1176,
+        "peak_force_n": 181.4,
+        "contact_ms": 1.708,
+        "bounces": 2,
+        "peak_v_nl_ratio": null
+      },
+      "bell": {
+        "peak_dbfs": -30.1,
+        "rms_dbfs": -49.17,
+        "centroid_hz": 2206.3,
+        "wash_centroid_hz": 2191.2,
+        "flux": 0.257,
+        "tail_r": 0.878,
+        "tail_mod_pct": 21.2,
+        "impulse_ns": 0.1225,
+        "peak_force_n": 417.9,
+        "contact_ms": 0.542,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "edge": {
+        "peak_dbfs": -26.77,
+        "rms_dbfs": -47.11,
+        "centroid_hz": 3818.3,
+        "wash_centroid_hz": 4000.1,
+        "flux": 0.344,
+        "tail_r": 0.615,
+        "tail_mod_pct": 9.2,
+        "impulse_ns": 0.065,
+        "peak_force_n": 135.6,
+        "contact_ms": 0.734,
+        "bounces": 1,
+        "peak_v_nl_ratio": null
+      },
+      "bell_minus_bow_peak_db": 1.24,
+      "bell_minus_bow_rms_db": 1.96,
+      "edge_minus_bow_peak_db": 4.57,
+      "edge_minus_bow_rms_db": 4.02
+    }
+  },
+  "reference_targets": {
+    "drskit_ohr_bell_minus_bow_rms_db": 0.73,
+    "avl_aax20_bell_minus_bow_rms_db": 0.83,
+    "drskit_ohr_edge_minus_bow_rms_db": 6.63,
+    "avl_aax20_edge_minus_bow_rms_db": 5.92
+  },
+  "presets_written": [
+    "presets/cy4_natural_ride.json",
+    "presets/cy4_dark_jazz_ride.json",
+    "presets/cy4_defined_ride.json"
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "max_coupled_freq_n64_hz": 13169.14,
+  "prewarp_formula_verdict": "CY3 undamped pre-warping formula w_pre^2 = 2*(1-cos(w*dt))/(dt^2*cos(w*dt)) is MATHEMATICALLY EXACT for the 3-level trapezoidal-stiffness SAV scheme when sigma=0 and w*dt < pi/2. For damped modes (sigma>0), un-prewarped sigma experiences a slight reduction factor 1/(1 + 0.5*(w_pre*dt)^2) (~2.4% at 4 kHz, ~0.6% at 2 kHz at 96 kHz). Exact damped pre-warping sigma_pre = sinh(sigma*dt)/(dt*cos(w_d*dt)) eliminates even this residual error to machine precision.",
+  "dispersion_audit": {
+    "1x_48000Hz": [
+      {
+        "freq_hz": 200.0,
+        "wdt_rad": 0.0262,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -0.247,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.0343,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 500.0,
+        "wdt_rad": 0.0654,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -1.544,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.2141,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 1000.0,
+        "wdt_rad": 0.1309,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -6.157,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.8555,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 2000.0,
+        "wdt_rad": 0.2618,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -24.358,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -3.4074,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 4000.0,
+        "wdt_rad": 0.5236,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -93.409,
+        "cy3_freq_err_cents": 1e-05,
+        "cy3_damp_err_pct": -13.3975,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 8000.0,
+        "wdt_rad": 1.0472,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -323.643,
+        "cy3_freq_err_cents": 3e-05,
+        "cy3_damp_err_pct": -50.0,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 11000.0,
+        "wdt_rad": 1.4399,
+        "within_prewarp_limit": false,
+        "raw_freq_err_cents": -534.276,
+        "cy3_freq_err_cents": -534.27636,
+        "cy3_damp_err_pct": -50.8998,
+        "exact_damped_freq_err_cents": -534.27636,
+        "exact_damped_damp_err_pct": -50.899789
+      },
+      {
+        "freq_hz": 16000.0,
+        "wdt_rad": 2.0944,
+        "within_prewarp_limit": false,
+        "raw_freq_err_cents": -890.376,
+        "cy3_freq_err_cents": -890.37632,
+        "cy3_damp_err_pct": -68.6839,
+        "exact_damped_freq_err_cents": -890.376316,
+        "exact_damped_damp_err_pct": -68.683898
+      },
+      {
+        "freq_hz": 18000.0,
+        "wdt_rad": 2.3562,
+        "within_prewarp_limit": false,
+        "raw_freq_err_cents": -1025.871,
+        "cy3_freq_err_cents": -1025.87066,
+        "cy3_damp_err_pct": -73.5157,
+        "exact_damped_freq_err_cents": -1025.870656,
+        "exact_damped_damp_err_pct": -73.51573
+      }
+    ],
+    "2x_96000Hz": [
+      {
+        "freq_hz": 200.0,
+        "wdt_rad": 0.0131,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -0.062,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.0086,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 500.0,
+        "wdt_rad": 0.0327,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -0.386,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.0535,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 1000.0,
+        "wdt_rad": 0.0654,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -1.544,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.2141,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 2000.0,
+        "wdt_rad": 0.1309,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -6.157,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.8555,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 4000.0,
+        "wdt_rad": 0.2618,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -24.358,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -3.4074,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 8000.0,
+        "wdt_rad": 0.5236,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -93.409,
+        "cy3_freq_err_cents": 1e-05,
+        "cy3_damp_err_pct": -13.3975,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 11000.0,
+        "wdt_rad": 0.7199,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -168.596,
+        "cy3_freq_err_cents": 2e-05,
+        "cy3_damp_err_pct": -24.816,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 16000.0,
+        "wdt_rad": 1.0472,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -323.643,
+        "cy3_freq_err_cents": 3e-05,
+        "cy3_damp_err_pct": -50.0,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 18000.0,
+        "wdt_rad": 1.1781,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -392.117,
+        "cy3_freq_err_cents": 4e-05,
+        "cy3_damp_err_pct": -61.7317,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": 0.0
+      }
+    ],
+    "4x_192000Hz": [
+      {
+        "freq_hz": 200.0,
+        "wdt_rad": 0.0065,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -0.015,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.0021,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 500.0,
+        "wdt_rad": 0.0164,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -0.097,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.0134,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 1000.0,
+        "wdt_rad": 0.0327,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -0.386,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.0535,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 2000.0,
+        "wdt_rad": 0.0654,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -1.544,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.2141,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 4000.0,
+        "wdt_rad": 0.1309,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -6.157,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -0.8555,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": -0.0
+      },
+      {
+        "freq_hz": 8000.0,
+        "wdt_rad": 0.2618,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -24.358,
+        "cy3_freq_err_cents": 0.0,
+        "cy3_damp_err_pct": -3.4074,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 11000.0,
+        "wdt_rad": 0.36,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -45.464,
+        "cy3_freq_err_cents": 1e-05,
+        "cy3_damp_err_pct": -6.4094,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 16000.0,
+        "wdt_rad": 0.5236,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -93.409,
+        "cy3_freq_err_cents": 1e-05,
+        "cy3_damp_err_pct": -13.3975,
+        "exact_damped_freq_err_cents": -0.0,
+        "exact_damped_damp_err_pct": 0.0
+      },
+      {
+        "freq_hz": 18000.0,
+        "wdt_rad": 0.589,
+        "within_prewarp_limit": true,
+        "raw_freq_err_cents": -116.551,
+        "cy3_freq_err_cents": 2e-05,
+        "cy3_damp_err_pct": -16.853,
+        "exact_damped_freq_err_cents": 0.0,
+        "exact_damped_damp_err_pct": -0.0
+      }
+    ]
+  },
+  "sav_vs_physical_energy": {
+    "1x": {
+      "fs_int_hz": 48000,
+      "sav_energy_balance_rel_err": 2.421396416707466e-14,
+      "peak_total_energy_j": 0.031739,
+      "peak_v_nl_ratio": 0.01827,
+      "max_aux_vs_vnl_rel_E_pct": 0.06757,
+      "rms_aux_vs_vnl_rel_E_pct": 0.04209,
+      "render_0p5s_s": 0.956
+    },
+    "2x": {
+      "fs_int_hz": 96000,
+      "sav_energy_balance_rel_err": 2.9107272148110037e-14,
+      "peak_total_energy_j": 0.033338,
+      "peak_v_nl_ratio": 0.01922,
+      "max_aux_vs_vnl_rel_E_pct": 0.02021,
+      "rms_aux_vs_vnl_rel_E_pct": 0.01464,
+      "render_0p5s_s": 1.855
+    },
+    "4x": {
+      "fs_int_hz": 192000,
+      "sav_energy_balance_rel_err": 1.7270906926825088e-14,
+      "peak_total_energy_j": 0.03304,
+      "peak_v_nl_ratio": 0.01856,
+      "max_aux_vs_vnl_rel_E_pct": 0.00504,
+      "rms_aux_vs_vnl_rel_E_pct": 0.00368,
+      "render_0p5s_s": 3.727
+    }
+  },
+  "svd_rank_audit": [
+    {
+      "strain_rank": 8,
+      "svd_energy_captured": 0.6269,
+      "peak_v_nl_ratio": 0.00965,
+      "render_0p35s_s": 1.011,
+      "rel_energy_err": 9.742207041085747e-15,
+      "spec_rel_l2_vs_r48": 0.3445
+    },
+    {
+      "strain_rank": 12,
+      "svd_energy_captured": 0.775,
+      "peak_v_nl_ratio": 0.01265,
+      "render_0p35s_s": 1.088,
+      "rel_energy_err": 1.5706880240884398e-14,
+      "spec_rel_l2_vs_r48": 0.1623
+    },
+    {
+      "strain_rank": 20,
+      "svd_energy_captured": 0.8944,
+      "peak_v_nl_ratio": 0.01318,
+      "render_0p35s_s": 1.24,
+      "rel_energy_err": 2.293790157814612e-14,
+      "spec_rel_l2_vs_r48": 0.0685
+    },
+    {
+      "strain_rank": 32,
+      "svd_energy_captured": 0.9664,
+      "peak_v_nl_ratio": 0.01454,
+      "render_0p35s_s": 1.461,
+      "rel_energy_err": 1.1287498713485887e-14,
+      "spec_rel_l2_vs_r48": 0.0252
+    },
+    {
+      "strain_rank": 48,
+      "svd_energy_captured": 0.9908,
+      "peak_v_nl_ratio": 0.0146,
+      "render_0p35s_s": 1.797,
+      "rel_energy_err": 1.4607759446505496e-14,
+      "spec_rel_l2_vs_r48": 0.0
+    }
+  ],
+  "elapsed_s": 35.83
+}

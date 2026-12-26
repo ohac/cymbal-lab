@@ -1,0 +1,1427 @@
+{
+  "version": "0.3.0-cy3",
+  "phase": "CY4",
+  "python_version": "3.14.10",
+  "platform": "Linux-6.18.67-x86_64-with-glibc2.44",
+  "runtime_limits": {
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "blas_build_name": "blas",
+    "used_threadpoolctl": true,
+    "threadpools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "prefix": "libgomp",
+        "num_threads": 1,
+        "filepath": "/nix/store/4xqn7w1bzyqq6sbdwsa2kq6718vj9f6g-gcc-16.2.0-lib/lib/libgomp.so.1.0.0"
+      }
+    ],
+    "openblas_direct_num_threads": null,
+    "os_threads": 1,
+    "rss_mb": 586.14,
+    "peak_rss_mb": 586.14
+  },
+  "any_clipped": false,
+  "any_nonfinite": false,
+  "total_elapsed_s": 13.93,
+  "calibrated_zone_ratios_full_med": {
+    "bell_minus_bow_peak_db": 3.89,
+    "bell_minus_bow_rms_db": 4.8,
+    "edge_minus_bow_peak_db": 4.84,
+    "edge_minus_bow_rms_db": 3.87
+  },
+  "engine_benchmarks_jazz_swing": {
+    "light": {
+      "duration_s": 7.028,
+      "render_time_s": 0.0494,
+      "rtf": 0.007,
+      "os_threads": 1,
+      "rss_mb": 227.91
+    },
+    "standard": {
+      "duration_s": 7.028,
+      "render_time_s": 0.0927,
+      "rtf": 0.0132,
+      "os_threads": 1,
+      "rss_mb": 245.96
+    },
+    "full": {
+      "duration_s": 7.028,
+      "render_time_s": 26.1115,
+      "rtf": 3.7152,
+      "os_threads": 1,
+      "rss_mb": 255.25
+    },
+    "minimal_hertz": {
+      "duration_s": 7.028,
+      "render_time_s": 0.092,
+      "rtf": 0.0131,
+      "os_threads": 1,
+      "rss_mb": 249.36
+    }
+  },
+  "wav_files": [
+    {
+      "file": "outputs/wav/cy4/A01_cy3_baseline_bow_med.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/A01_cy3_baseline_bow_med_norm_-1dBFS.wav",
+      "group": "A",
+      "description": "CY3 Combined Baseline: Bow Medium (v=0.62)",
+      "reused_cache": true,
+      "render_time_s": 14.0117,
+      "basic": {
+        "duration_s": 4.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.11731338500976562,
+        "peak_dbfs": -18.61304867427148,
+        "rms": 0.00441787093505541,
+        "rms_dbfs": -47.09573951764838,
+        "crest_factor_db": 28.482690843376908,
+        "dc_offset": -1.1002024014790853e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4494.265968919475,
+        "attack_spectral_centroid_hz": 7537.3706459305,
+        "wash_spectral_centroid_hz": 4304.3149666617155,
+        "max_rms_env_dbfs": -33.03929270682988
+      },
+      "attack": {
+        "onset_s": 0.02,
+        "peak_s": 0.0201875,
+        "attack_onset_to_peak_ms": 0.1875,
+        "attack_10_90_ms": 0.3125,
+        "noise_floor_dbfs": -140.0
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3387618160889558,
+        "attack_flux": 0.36688529523448665,
+        "tail_flux": 0.3469123205983218,
+        "hi_wash_to_lo_ratio_early": 1.003438386071208,
+        "hi_early_to_attack_ratio": 0.482092592084202,
+        "hi_late_to_early_ratio": 0.033950454718741335,
+        "tail_mod_rms_pct": 10.145195454807725,
+        "tail_p95_p5_db": 2.83820442267017,
+        "tail_max_autocorr_r": 0.28255551539927803,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 4.9096,
+          "energy_share_pct": 0.47
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 6.4008,
+          "energy_share_pct": 5.06
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 4.1981,
+          "energy_share_pct": 25.8
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 2.423,
+          "energy_share_pct": 45.13
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 1.6812,
+          "energy_share_pct": 29.13
+        }
+      },
+      "sav_info": null,
+      "stick_info": null
+    },
+    {
+      "file": "outputs/wav/cy4/A02_cy4_calibrated_bow_soft.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/A02_cy4_calibrated_bow_soft_norm_-1dBFS.wav",
+      "group": "A",
+      "description": "CY4 Calibrated Natural Ride (Full): Bow Soft (v=0.28)",
+      "reused_cache": true,
+      "render_time_s": 14.691,
+      "basic": {
+        "duration_s": 4.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.022799372673034668,
+        "peak_dbfs": -32.841542049804545,
+        "rms": 0.0021932726470658193,
+        "rms_dbfs": -53.178147551072136,
+        "crest_factor_db": 20.33660550126759,
+        "dc_offset": 8.650124073028565e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 2627.615144644465,
+        "attack_spectral_centroid_hz": 3638.300911977007,
+        "wash_spectral_centroid_hz": 2861.3768780047008,
+        "max_rms_env_dbfs": -43.018753345243155
+      },
+      "attack": {
+        "onset_s": 0.08783333333333333,
+        "peak_s": 0.12783333333333333,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.645833333333336,
+        "noise_floor_dbfs": -44.84922165502762
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.34063532411417974,
+        "attack_flux": 0.35070894070274145,
+        "tail_flux": 0.34387757640388444,
+        "hi_wash_to_lo_ratio_early": 0.27541279642666705,
+        "hi_early_to_attack_ratio": 0.6943837853859715,
+        "hi_late_to_early_ratio": 0.12368546397609582,
+        "tail_mod_rms_pct": 12.890347977173583,
+        "tail_p95_p5_db": 3.520331476789977,
+        "tail_max_autocorr_r": 0.6459632004676276,
+        "tail_max_autocorr_lag_ms": 80.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1999,
+          "energy_share_pct": 29.52
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.8139,
+          "energy_share_pct": 30.37
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.7654,
+          "energy_share_pct": 18.58
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.2812,
+          "energy_share_pct": 26.95
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.2064,
+          "energy_share_pct": 2.48
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.00224,
+        "rel_energy_balance_err": 5.1033688993479253e-14,
+        "sav_min_arg": 5.0
+      },
+      "stick_info": {
+        "num_strikes": 1,
+        "total_bounces": 2,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.046,
+        "mean_contact_ms": 1.75
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/A03_cy4_calibrated_bow_med.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/A03_cy4_calibrated_bow_med_norm_-1dBFS.wav",
+      "group": "A",
+      "description": "CY4 Calibrated Natural Ride (Full): Bow Medium (v=0.62)",
+      "reused_cache": true,
+      "render_time_s": 14.5541,
+      "basic": {
+        "duration_s": 4.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.0772862434387207,
+        "peak_dbfs": -22.237956028574878,
+        "rms": 0.0067637423004939514,
+        "rms_dbfs": -43.396258948764086,
+        "crest_factor_db": 21.1583029201892,
+        "dc_offset": 1.747161149978638e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 2935.182554217105,
+        "attack_spectral_centroid_hz": 4195.724094507307,
+        "wash_spectral_centroid_hz": 3250.1197147368466,
+        "max_rms_env_dbfs": -33.05158212938444
+      },
+      "attack": {
+        "onset_s": 0.0391875,
+        "peak_s": 0.0791875,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 4.333333333333333,
+        "noise_floor_dbfs": -37.30960753071185
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3402166444688637,
+        "attack_flux": 0.3326990000861057,
+        "tail_flux": 0.34428937263472364,
+        "hi_wash_to_lo_ratio_early": 0.4519333447214521,
+        "hi_early_to_attack_ratio": 0.7278036553488222,
+        "hi_late_to_early_ratio": 0.11790514747076343,
+        "tail_mod_rms_pct": 10.96753136334638,
+        "tail_p95_p5_db": 3.1217075364110016,
+        "tail_max_autocorr_r": 0.5908398296480045,
+        "tail_max_autocorr_lag_ms": 80.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 1.6659,
+          "energy_share_pct": 17.47
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.7987,
+          "energy_share_pct": 18.5
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.7323,
+          "energy_share_pct": 17.82
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.2947,
+          "energy_share_pct": 41.74
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.1991,
+          "energy_share_pct": 5.76
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.00558,
+        "rel_energy_balance_err": 9.056063191015261e-14,
+        "sav_min_arg": 4.99999
+      },
+      "stick_info": {
+        "num_strikes": 1,
+        "total_bounces": 2,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1176,
+        "mean_contact_ms": 1.708
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/A04_cy4_calibrated_bow_hard.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/A04_cy4_calibrated_bow_hard_norm_-1dBFS.wav",
+      "group": "A",
+      "description": "CY4 Calibrated Natural Ride (Full): Bow Hard (v=0.95)",
+      "reused_cache": true,
+      "render_time_s": 14.7025,
+      "basic": {
+        "duration_s": 4.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.1521739959716797,
+        "peak_dbfs": -16.353191099913428,
+        "rms": 0.013116660146567531,
+        "rms_dbfs": -37.64353467811869,
+        "crest_factor_db": 21.290343578205263,
+        "dc_offset": 1.8358230590820312e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 3147.7924477897836,
+        "attack_spectral_centroid_hz": 4521.478712876906,
+        "wash_spectral_centroid_hz": 3492.409785833278,
+        "max_rms_env_dbfs": -27.114099564594824
+      },
+      "attack": {
+        "onset_s": 0.03916666666666667,
+        "peak_s": 0.07916666666666666,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 4.3125,
+        "noise_floor_dbfs": -31.222983729731332
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3367629072334774,
+        "attack_flux": 0.3215217320059704,
+        "tail_flux": 0.338918967228874,
+        "hi_wash_to_lo_ratio_early": 0.5947732489258976,
+        "hi_early_to_attack_ratio": 0.7141260345910441,
+        "hi_late_to_early_ratio": 0.11593127822791012,
+        "tail_mod_rms_pct": 9.981049996444435,
+        "tail_p95_p5_db": 2.808431540380326,
+        "tail_max_autocorr_r": 0.5797137310160059,
+        "tail_max_autocorr_lag_ms": 165.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 5.9733,
+          "energy_share_pct": 12.18
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.7958,
+          "energy_share_pct": 13.01
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.7298,
+          "energy_share_pct": 17.07
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.2948,
+          "energy_share_pct": 48.5
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.1898,
+          "energy_share_pct": 9.17
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.01003,
+        "rel_energy_balance_err": 8.37177549506407e-14,
+        "sav_min_arg": 4.99996
+      },
+      "stick_info": {
+        "num_strikes": 1,
+        "total_bounces": 2,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1939,
+        "mean_contact_ms": 1.667
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/A05_cy4_calibrated_bell_med.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/A05_cy4_calibrated_bell_med_norm_-1dBFS.wav",
+      "group": "A",
+      "description": "CY4 Calibrated Natural Ride (Full): Bell Medium (v=0.62)",
+      "reused_cache": true,
+      "render_time_s": 14.5811,
+      "basic": {
+        "duration_s": 4.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.12099683284759521,
+        "peak_dbfs": -18.344519948185788,
+        "rms": 0.01174958762092979,
+        "rms_dbfs": -38.59954751396825,
+        "crest_factor_db": 20.255027565782456,
+        "dc_offset": -6.3056747118632e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 2379.480740248157,
+        "attack_spectral_centroid_hz": 2931.388398874584,
+        "wash_spectral_centroid_hz": 2445.706206876191,
+        "max_rms_env_dbfs": -26.989800410228874
+      },
+      "attack": {
+        "onset_s": 0.05416666666666667,
+        "peak_s": 0.09416666666666666,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 21.770833333333332,
+        "noise_floor_dbfs": -32.51632142472075
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.22730765071730166,
+        "attack_flux": 0.2422202869436069,
+        "tail_flux": 0.2263392313263516,
+        "hi_wash_to_lo_ratio_early": 0.1874335502803069,
+        "hi_early_to_attack_ratio": 0.6970208836340239,
+        "hi_late_to_early_ratio": 0.12111142915385409,
+        "tail_mod_rms_pct": 26.88001428785953,
+        "tail_p95_p5_db": 7.053849972094056,
+        "tail_max_autocorr_r": 0.929252196830284,
+        "tail_max_autocorr_lag_ms": 170.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1954,
+          "energy_share_pct": 8.57
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.4936,
+          "energy_share_pct": 2.25
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.1953,
+          "energy_share_pct": 71.37
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 3.7001,
+          "energy_share_pct": 7.18
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 1.7121,
+          "energy_share_pct": 0.73
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.01103,
+        "rel_energy_balance_err": 4.835194744590154e-14,
+        "sav_min_arg": 4.99992
+      },
+      "stick_info": {
+        "num_strikes": 1,
+        "total_bounces": 1,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1208,
+        "mean_contact_ms": 0.453
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/A06_cy4_calibrated_edge_med.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/A06_cy4_calibrated_edge_med_norm_-1dBFS.wav",
+      "group": "A",
+      "description": "CY4 Calibrated Natural Ride (Full): Edge Medium (v=0.62)",
+      "reused_cache": true,
+      "render_time_s": 14.6353,
+      "basic": {
+        "duration_s": 4.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.13499665260314941,
+        "peak_dbfs": -17.393540004026484,
+        "rms": 0.010558573277950479,
+        "rms_dbfs": -39.52789523334373,
+        "crest_factor_db": 22.13435522931725,
+        "dc_offset": -1.0536983609199524e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 3604.3339907780305,
+        "attack_spectral_centroid_hz": 5484.80390550393,
+        "wash_spectral_centroid_hz": 3915.81466980257,
+        "max_rms_env_dbfs": -28.16072157495065
+      },
+      "attack": {
+        "onset_s": 0.02,
+        "peak_s": 0.024958333333333332,
+        "attack_onset_to_peak_ms": 4.958333333333333,
+        "attack_10_90_ms": 5.0,
+        "noise_floor_dbfs": -140.0
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.336038277088487,
+        "attack_flux": 0.3513170026150962,
+        "tail_flux": 0.3416785879669244,
+        "hi_wash_to_lo_ratio_early": 0.6019479085502261,
+        "hi_early_to_attack_ratio": 0.6453329280881306,
+        "hi_late_to_early_ratio": 0.107082288137964,
+        "tail_mod_rms_pct": 10.401966994661509,
+        "tail_p95_p5_db": 2.836881433470758,
+        "tail_max_autocorr_r": 0.6022887190298832,
+        "tail_max_autocorr_lag_ms": 255.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 5.8576,
+          "energy_share_pct": 12.24
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.0654,
+          "energy_share_pct": 9.5
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.5825,
+          "energy_share_pct": 23.2
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 3.9729,
+          "energy_share_pct": 41.22
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 1.9579,
+          "energy_share_pct": 12.83
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.00844,
+        "rel_energy_balance_err": 1.0227305113907901e-13,
+        "sav_min_arg": 4.99997
+      },
+      "stick_info": {
+        "num_strikes": 1,
+        "total_bounces": 1,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.065,
+        "mean_contact_ms": 0.734
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/B01_cy4_light_jazz_swing.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/B01_cy4_light_jazz_swing_norm_-1dBFS.wav",
+      "group": "B",
+      "description": "CY4 Light Engine (Linear+Fresnel+Hammering+Unidir): Jazz Swing",
+      "reused_cache": true,
+      "render_time_s": 0.0494,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.3748199939727783,
+        "peak_dbfs": -8.523545013078488,
+        "rms": 0.0432256851628927,
+        "rms_dbfs": -27.285162281448553,
+        "crest_factor_db": 18.761617268370063,
+        "dc_offset": -2.4431478462106955e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 3968.985670572747,
+        "attack_spectral_centroid_hz": 4064.6097787584845,
+        "wash_spectral_centroid_hz": 3697.8200798546145,
+        "max_rms_env_dbfs": -20.455804535763278
+      },
+      "attack": {
+        "onset_s": 1.3187083333333334,
+        "peak_s": 1.3586666666666667,
+        "attack_onset_to_peak_ms": 39.958333333333336,
+        "attack_10_90_ms": 35.395833333333336,
+        "noise_floor_dbfs": -26.18435347911042
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3055484699521274,
+        "attack_flux": 0.33190532869544864,
+        "tail_flux": 0.31967417543549237,
+        "hi_wash_to_lo_ratio_early": 0.7540081426177427,
+        "hi_early_to_attack_ratio": 1.3994288573677574,
+        "hi_late_to_early_ratio": 0.7431213141360076,
+        "tail_mod_rms_pct": 33.14077495312828,
+        "tail_p95_p5_db": 7.954819817713371,
+        "tail_max_autocorr_r": 0.8758005492831042,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1923,
+          "energy_share_pct": 8.15
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 9.352,
+          "energy_share_pct": 9.54
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 7.207,
+          "energy_share_pct": 27.4
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 5.5008,
+          "energy_share_pct": 51.84
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 6.0492,
+          "energy_share_pct": 1.52
+        }
+      },
+      "sav_info": null,
+      "stick_info": null
+    },
+    {
+      "file": "outputs/wav/cy4/B02_cy4_standard_jazz_swing.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/B02_cy4_standard_jazz_swing_norm_-1dBFS.wav",
+      "group": "B",
+      "description": "CY4 Standard Engine (Light + Bidir Hertz): Jazz Swing",
+      "reused_cache": true,
+      "render_time_s": 0.0927,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.17918360233306885,
+        "peak_dbfs": -14.93403473076651,
+        "rms": 0.024186495117549313,
+        "rms_dbfs": -32.32854122010489,
+        "crest_factor_db": 17.39450648933838,
+        "dc_offset": -1.9169911868228266e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4613.375497514925,
+        "attack_spectral_centroid_hz": 4854.312789835784,
+        "wash_spectral_centroid_hz": 4386.1895376806015,
+        "max_rms_env_dbfs": -26.23857853400615
+      },
+      "attack": {
+        "onset_s": 0.45339583333333333,
+        "peak_s": 0.4933958333333333,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 34.854166666666664,
+        "noise_floor_dbfs": -33.596711732509384
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3034832164353225,
+        "attack_flux": 0.32667305008295033,
+        "tail_flux": 0.3054145330387922,
+        "hi_wash_to_lo_ratio_early": 0.6799408965178065,
+        "hi_early_to_attack_ratio": 1.2575463894515702,
+        "hi_late_to_early_ratio": 0.9164269903032376,
+        "tail_mod_rms_pct": 21.432835524972667,
+        "tail_p95_p5_db": 5.770362084175005,
+        "tail_max_autocorr_r": 0.762322009560066,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1932,
+          "energy_share_pct": 12.21
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 12.0323,
+          "energy_share_pct": 12.52
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 10.7878,
+          "energy_share_pct": 12.79
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 8.9777,
+          "energy_share_pct": 57.0
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 13.056,
+          "energy_share_pct": 6.67
+        }
+      },
+      "sav_info": null,
+      "stick_info": {
+        "num_strikes": 12,
+        "total_bounces": 22,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1126,
+        "mean_contact_ms": 1.496
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/B03_cy4_full_jazz_swing.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/B03_cy4_full_jazz_swing_norm_-1dBFS.wav",
+      "group": "B",
+      "description": "CY4 Full Engine (Standard + SAV Nonlinear): Jazz Swing",
+      "reused_cache": true,
+      "render_time_s": 26.1115,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.18827199935913086,
+        "peak_dbfs": -14.504285307373312,
+        "rms": 0.023951186125796005,
+        "rms_dbfs": -32.41345948621375,
+        "crest_factor_db": 17.909174178840438,
+        "dc_offset": -2.1092203491512353e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4515.750278955201,
+        "attack_spectral_centroid_hz": 4472.873051005341,
+        "wash_spectral_centroid_hz": 4158.227987398051,
+        "max_rms_env_dbfs": -25.95622031344078
+      },
+      "attack": {
+        "onset_s": 2.1925208333333335,
+        "peak_s": 2.2325208333333335,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 34.791666666666664,
+        "noise_floor_dbfs": -30.00578359106527
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.2977048618347057,
+        "attack_flux": 0.31222481850927125,
+        "tail_flux": 0.29884129833260914,
+        "hi_wash_to_lo_ratio_early": 0.5098654401748939,
+        "hi_early_to_attack_ratio": 1.1236176643819993,
+        "hi_late_to_early_ratio": 0.5118995927986335,
+        "tail_mod_rms_pct": 8.062666936276555,
+        "tail_p95_p5_db": 2.284612824330921,
+        "tail_max_autocorr_r": 0.6440230523665562,
+        "tail_max_autocorr_lag_ms": 85.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1915,
+          "energy_share_pct": 14.26
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 10.1926,
+          "energy_share_pct": 15.0
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.5558,
+          "energy_share_pct": 13.03
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.1493,
+          "energy_share_pct": 54.29
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 4.0936,
+          "energy_share_pct": 4.68
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.01723,
+        "rel_energy_balance_err": 5.802996971837614e-14,
+        "sav_min_arg": 4.99984
+      },
+      "stick_info": {
+        "num_strikes": 12,
+        "total_bounces": 23,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1146,
+        "mean_contact_ms": 1.578
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/B04_cy4_minimal_hertz_jazz_swing.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/B04_cy4_minimal_hertz_jazz_swing_norm_-1dBFS.wav",
+      "group": "B",
+      "description": "CY4 Minimal-Hertz (Linear Shell + Fresnel Radiation + Bidir Hertz; NO Hammering, NO NL): Jazz Swing",
+      "reused_cache": false,
+      "render_time_s": 0.092,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.19773204917688092,
+        "peak_dbfs": -14.078458656963477,
+        "rms": 0.018810626217483854,
+        "rms_dbfs": -34.51193492549348,
+        "crest_factor_db": 20.433476268530004,
+        "dc_offset": -1.6966143189279108e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4759.340520596386,
+        "attack_spectral_centroid_hz": 5095.31390182667,
+        "wash_spectral_centroid_hz": 4482.276932895398,
+        "max_rms_env_dbfs": -27.273802414507784
+      },
+      "attack": {
+        "onset_s": 0.4451875,
+        "peak_s": 0.4851875,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.625,
+        "noise_floor_dbfs": -34.466470594411774
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.31039297958237333,
+        "attack_flux": 0.3272194109965832,
+        "tail_flux": 0.30354086077247516,
+        "hi_wash_to_lo_ratio_early": 0.9553944326206052,
+        "hi_early_to_attack_ratio": 1.4872229486118456,
+        "hi_late_to_early_ratio": 0.8833920658879497,
+        "tail_mod_rms_pct": 26.05759835640957,
+        "tail_p95_p5_db": 7.095913651564842,
+        "tail_max_autocorr_r": 0.7466473931090849,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 3.9537,
+          "energy_share_pct": 5.14
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 10.7402,
+          "energy_share_pct": 8.18
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 11.1509,
+          "energy_share_pct": 10.16
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 8.6559,
+          "energy_share_pct": 63.65
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 16.5213,
+          "energy_share_pct": 8.08
+        }
+      },
+      "sav_info": null,
+      "stick_info": {
+        "num_strikes": 12,
+        "total_bounces": 24,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1228,
+        "mean_contact_ms": 1.538
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/C01_preset_natural_ride_jazz_swing.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/C01_preset_natural_ride_jazz_swing_norm_-1dBFS.wav",
+      "group": "C",
+      "description": "CY4 Preset — Natural Ride (Full): Jazz Swing",
+      "reused_cache": true,
+      "render_time_s": 26.1115,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.18827199935913086,
+        "peak_dbfs": -14.504285307373312,
+        "rms": 0.023951186125796005,
+        "rms_dbfs": -32.41345948621375,
+        "crest_factor_db": 17.909174178840438,
+        "dc_offset": -2.1092203491512353e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4515.750278955201,
+        "attack_spectral_centroid_hz": 4472.873051005341,
+        "wash_spectral_centroid_hz": 4158.227987398051,
+        "max_rms_env_dbfs": -25.95622031344078
+      },
+      "attack": {
+        "onset_s": 2.1925208333333335,
+        "peak_s": 2.2325208333333335,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 34.791666666666664,
+        "noise_floor_dbfs": -30.00578359106527
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.2977048618347057,
+        "attack_flux": 0.31222481850927125,
+        "tail_flux": 0.29884129833260914,
+        "hi_wash_to_lo_ratio_early": 0.5098654401748939,
+        "hi_early_to_attack_ratio": 1.1236176643819993,
+        "hi_late_to_early_ratio": 0.5118995927986335,
+        "tail_mod_rms_pct": 8.062666936276555,
+        "tail_p95_p5_db": 2.284612824330921,
+        "tail_max_autocorr_r": 0.6440230523665562,
+        "tail_max_autocorr_lag_ms": 85.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1915,
+          "energy_share_pct": 14.26
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 10.1926,
+          "energy_share_pct": 15.0
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.5558,
+          "energy_share_pct": 13.03
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.1493,
+          "energy_share_pct": 54.29
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 4.0936,
+          "energy_share_pct": 4.68
+        }
+      },
+      "sav_info": null,
+      "stick_info": null
+    },
+    {
+      "file": "outputs/wav/cy4/C02_preset_dark_jazz_ride_jazz_swing.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/C02_preset_dark_jazz_ride_jazz_swing_norm_-1dBFS.wav",
+      "group": "C",
+      "description": "CY4 Preset — Dark Jazz Ride (Full): Jazz Swing",
+      "reused_cache": true,
+      "render_time_s": 25.954,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.1107327938079834,
+        "peak_dbfs": -19.114474852396356,
+        "rms": 0.01574664977495272,
+        "rms_dbfs": -36.05623663306848,
+        "crest_factor_db": 16.94176178067212,
+        "dc_offset": -4.958028265863793e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 3009.750986502938,
+        "attack_spectral_centroid_hz": 3010.4793498177564,
+        "wash_spectral_centroid_hz": 2825.2784580681314,
+        "max_rms_env_dbfs": -30.299095140696526
+      },
+      "attack": {
+        "onset_s": 1.405875,
+        "peak_s": 1.445875,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 38.416666666666664,
+        "noise_floor_dbfs": -33.9138801701744
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3235300067439567,
+        "attack_flux": 0.3230987490844382,
+        "tail_flux": 0.32578527048310785,
+        "hi_wash_to_lo_ratio_early": 0.20737088647690635,
+        "hi_early_to_attack_ratio": 0.7001817618184748,
+        "hi_late_to_early_ratio": 0.9171903277166839,
+        "tail_mod_rms_pct": 27.492691871492127,
+        "tail_p95_p5_db": 6.911068596351292,
+        "tail_max_autocorr_r": 0.7322970466485055,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 9.2479,
+          "energy_share_pct": 32.48
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 9.6266,
+          "energy_share_pct": 19.7
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 11.2402,
+          "energy_share_pct": 23.38
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.5066,
+          "energy_share_pct": 18.56
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.727,
+          "energy_share_pct": 0.17
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.01085,
+        "rel_energy_balance_err": 4.272138198757602e-14,
+        "sav_min_arg": 4.99993
+      },
+      "stick_info": {
+        "num_strikes": 12,
+        "total_bounces": 12,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1337,
+        "mean_contact_ms": 2.202
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/C03_preset_defined_ride_jazz_swing.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/C03_preset_defined_ride_jazz_swing_norm_-1dBFS.wav",
+      "group": "C",
+      "description": "CY4 Preset — Defined Ride (Full): Jazz Swing",
+      "reused_cache": true,
+      "render_time_s": 26.2237,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.28221237659454346,
+        "peak_dbfs": -10.988478878334382,
+        "rms": 0.03375177691343543,
+        "rms_dbfs": -29.434067162800925,
+        "crest_factor_db": 18.44558828446654,
+        "dc_offset": -5.7711152190212725e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 5064.739174180066,
+        "attack_spectral_centroid_hz": 5170.464947544592,
+        "wash_spectral_centroid_hz": 4640.281523738513,
+        "max_rms_env_dbfs": -23.39993968989985
+      },
+      "attack": {
+        "onset_s": 0.4483958333333333,
+        "peak_s": 0.4883958333333333,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.541666666666664,
+        "noise_floor_dbfs": -27.74218324963069
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.21605743507720934,
+        "attack_flux": 0.262757926224737,
+        "tail_flux": 0.23393215933428368,
+        "hi_wash_to_lo_ratio_early": 0.9895405832403139,
+        "hi_early_to_attack_ratio": 1.303671254029482,
+        "hi_late_to_early_ratio": 0.7811633907339333,
+        "tail_mod_rms_pct": 27.184339564456362,
+        "tail_p95_p5_db": 7.496210339995798,
+        "tail_max_autocorr_r": 0.8188681009092743,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1963,
+          "energy_share_pct": 2.52
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 6.4943,
+          "energy_share_pct": 3.69
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 9.2779,
+          "energy_share_pct": 53.15
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 10.3804,
+          "energy_share_pct": 22.71
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 14.4215,
+          "energy_share_pct": 4.62
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.00213,
+        "rel_energy_balance_err": 6.291495102672683e-14,
+        "sav_min_arg": 4.99999
+      },
+      "stick_info": {
+        "num_strikes": 12,
+        "total_bounces": 13,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.0827,
+        "mean_contact_ms": 0.67
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/D01_cy4_natural_accented_ride.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/D01_cy4_natural_accented_ride_norm_-1dBFS.wav",
+      "group": "D",
+      "description": "CY4 Natural Ride (Full): Accented Ride (Bell/Bow balance test)",
+      "reused_cache": true,
+      "render_time_s": 27.6767,
+      "basic": {
+        "duration_s": 7.379416666666667,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.3147851228713989,
+        "peak_dbfs": -10.039716022290863,
+        "rms": 0.03533306642032334,
+        "rms_dbfs": -29.036373403787593,
+        "crest_factor_db": 18.996657381496732,
+        "dc_offset": 2.400966067169459e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 5124.482585606348,
+        "attack_spectral_centroid_hz": 3370.097260215583,
+        "wash_spectral_centroid_hz": 3780.579320461324,
+        "max_rms_env_dbfs": -21.162213009687424
+      },
+      "attack": {
+        "onset_s": 1.848875,
+        "peak_s": 1.888875,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.916666666666664,
+        "noise_floor_dbfs": -27.88321324328702
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.33854376945047293,
+        "attack_flux": 0.2806644384173402,
+        "tail_flux": 0.33758073938323224,
+        "hi_wash_to_lo_ratio_early": 0.2965668941654572,
+        "hi_early_to_attack_ratio": 0.8422861815162695,
+        "hi_late_to_early_ratio": 1.3771204976034672,
+        "tail_mod_rms_pct": 26.270037271541856,
+        "tail_p95_p5_db": 7.480906062173286,
+        "tail_max_autocorr_r": 0.8452907726183373,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1944,
+          "energy_share_pct": 9.4
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 8.4953,
+          "energy_share_pct": 7.69
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 7.3806,
+          "energy_share_pct": 43.93
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.1273,
+          "energy_share_pct": 27.4
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 1.8843,
+          "energy_share_pct": 6.15
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.02299,
+        "rel_energy_balance_err": 1.2041478925084447e-13,
+        "sav_min_arg": 4.99954
+      },
+      "stick_info": {
+        "num_strikes": 12,
+        "total_bounces": 20,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1236,
+        "mean_contact_ms": 1.046
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/D02_cy4_natural_soft_hard_mixed.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/D02_cy4_natural_soft_hard_mixed_norm_-1dBFS.wav",
+      "group": "D",
+      "description": "CY4 Natural Ride (Full): Soft/Hard Mixed",
+      "reused_cache": true,
+      "render_time_s": 23.4655,
+      "basic": {
+        "duration_s": 6.3625,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.2517697811126709,
+        "peak_dbfs": -11.97992795347403,
+        "rms": 0.02537122674767998,
+        "rms_dbfs": -31.91317066591803,
+        "crest_factor_db": 19.933242712444,
+        "dc_offset": 1.6593277337274757e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4570.791038475557,
+        "attack_spectral_centroid_hz": 5765.784137386602,
+        "wash_spectral_centroid_hz": 3838.749424276099,
+        "max_rms_env_dbfs": -21.297092033195337
+      },
+      "attack": {
+        "onset_s": 1.4212083333333334,
+        "peak_s": 1.4612083333333334,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 9.354166666666666,
+        "noise_floor_dbfs": -33.22545828152059
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.2552077230767057,
+        "attack_flux": 0.35565351067226375,
+        "tail_flux": 0.2638340159925939,
+        "hi_wash_to_lo_ratio_early": 0.7246029586084147,
+        "hi_early_to_attack_ratio": 1.544554133581273,
+        "hi_late_to_early_ratio": 0.19694600406319265,
+        "tail_mod_rms_pct": 25.297591354749464,
+        "tail_p95_p5_db": 6.579412132131857,
+        "tail_max_autocorr_r": 0.9235812142099519,
+        "tail_max_autocorr_lag_ms": 170.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 5.0441,
+          "energy_share_pct": 8.68
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 9.4417,
+          "energy_share_pct": 3.47
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.2814,
+          "energy_share_pct": 50.22
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 5.4809,
+          "energy_share_pct": 23.09
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.9991,
+          "energy_share_pct": 8.03
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.0179,
+        "rel_energy_balance_err": 1.068728439079791e-13,
+        "sav_min_arg": 4.99951
+      },
+      "stick_info": {
+        "num_strikes": 8,
+        "total_bounces": 12,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.0854,
+        "mean_contact_ms": 1.117
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/D03_cy4_natural_lingering_restrikes.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/D03_cy4_natural_lingering_restrikes_norm_-1dBFS.wav",
+      "group": "D",
+      "description": "CY4 Natural Ride (Full): Lingering Re-Strikes",
+      "reused_cache": true,
+      "render_time_s": 22.3794,
+      "basic": {
+        "duration_s": 6.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.3702566623687744,
+        "peak_dbfs": -8.629942361525334,
+        "rms": 0.029090421083164845,
+        "rms_dbfs": -30.72499984609948,
+        "crest_factor_db": 22.09505748457414,
+        "dc_offset": -2.5923467344707913e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4639.238578095312,
+        "attack_spectral_centroid_hz": 5108.286264844525,
+        "wash_spectral_centroid_hz": 3619.561738693978,
+        "max_rms_env_dbfs": -21.577588161971182
+      },
+      "attack": {
+        "onset_s": 1.537,
+        "peak_s": 1.577,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.895833333333336,
+        "noise_floor_dbfs": -28.89179157962562
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3005246546621763,
+        "attack_flux": 0.3910401474927251,
+        "tail_flux": 0.2989462114030567,
+        "hi_wash_to_lo_ratio_early": 0.6381364328155553,
+        "hi_early_to_attack_ratio": 0.6702698215547674,
+        "hi_late_to_early_ratio": 0.14885501223869785,
+        "tail_mod_rms_pct": 13.797607806186027,
+        "tail_p95_p5_db": 3.6984977659454614,
+        "tail_max_autocorr_r": 0.799183068611405,
+        "tail_max_autocorr_lag_ms": 165.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 5.0442,
+          "energy_share_pct": 10.17
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.5126,
+          "energy_share_pct": 8.91
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.5095,
+          "energy_share_pct": 36.72
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.1433,
+          "energy_share_pct": 34.43
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.5629,
+          "energy_share_pct": 6.43
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.01869,
+        "rel_energy_balance_err": 6.445260991583267e-14,
+        "sav_min_arg": 4.99967
+      },
+      "stick_info": {
+        "num_strikes": 9,
+        "total_bounces": 12,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1129,
+        "mean_contact_ms": 1.23
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/D04_cy4_dark_jazz_accented_ride.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/D04_cy4_dark_jazz_accented_ride_norm_-1dBFS.wav",
+      "group": "D",
+      "description": "CY4 Dark Jazz Ride (Full): Accented Ride",
+      "reused_cache": true,
+      "render_time_s": 26.9933,
+      "basic": {
+        "duration_s": 7.379416666666667,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.1517564058303833,
+        "peak_dbfs": -16.377059354896545,
+        "rms": 0.018782475946372414,
+        "rms_dbfs": -34.524943173272064,
+        "crest_factor_db": 18.147883818375515,
+        "dc_offset": 2.8246125096573575e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 3487.3779277338144,
+        "attack_spectral_centroid_hz": 3622.9654098952187,
+        "wash_spectral_centroid_hz": 2934.8092708048653,
+        "max_rms_env_dbfs": -26.230600767616636
+      },
+      "attack": {
+        "onset_s": 3.4538333333333333,
+        "peak_s": 3.4938333333333333,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.791666666666664,
+        "noise_floor_dbfs": -32.7867699152784
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.31823304833880195,
+        "attack_flux": 0.36129114016476643,
+        "tail_flux": 0.3209349302378273,
+        "hi_wash_to_lo_ratio_early": 0.3593599479947534,
+        "hi_early_to_attack_ratio": 0.6342852750621147,
+        "hi_late_to_early_ratio": 0.15588990195431218,
+        "tail_mod_rms_pct": 8.279954716724674,
+        "tail_p95_p5_db": 2.2790219669083527,
+        "tail_max_autocorr_r": 0.39749162963004714,
+        "tail_max_autocorr_lag_ms": 200.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 4.614,
+          "energy_share_pct": 10.38
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 8.1309,
+          "energy_share_pct": 10.58
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.6968,
+          "energy_share_pct": 43.77
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.4484,
+          "energy_share_pct": 27.02
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 1.8352,
+          "energy_share_pct": 0.68
+        }
+      },
+      "sav_info": {
+        "peak_v_nl_ratio": 0.01426,
+        "rel_energy_balance_err": 7.561451464965784e-14,
+        "sav_min_arg": 4.99988
+      },
+      "stick_info": {
+        "num_strikes": 12,
+        "total_bounces": 14,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1333,
+        "mean_contact_ms": 1.821
+      }
+    },
+    {
+      "file": "outputs/wav/cy4/D05_cy4_minimal_hertz_lingering_restrikes.wav",
+      "normalized_copy": "outputs/wav/cy4/normalized/D05_cy4_minimal_hertz_lingering_restrikes_norm_-1dBFS.wav",
+      "group": "D",
+      "description": "CY4 Minimal-Hertz (NO Hammering, NO NL): Lingering Re-Strikes (C06 counterpart)",
+      "reused_cache": false,
+      "render_time_s": 0.0714,
+      "basic": {
+        "duration_s": 6.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.329425378149428,
+        "peak_dbfs": -9.644858937222798,
+        "rms": 0.030299168345378418,
+        "rms_dbfs": -30.371385837854792,
+        "crest_factor_db": 20.726526900631992,
+        "dc_offset": -2.2245366510440748e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 5099.473625557259,
+        "attack_spectral_centroid_hz": 5438.136750051883,
+        "wash_spectral_centroid_hz": 3848.703284593435,
+        "max_rms_env_dbfs": -19.989358375158414
+      },
+      "attack": {
+        "onset_s": 1.5873958333333333,
+        "peak_s": 1.6273958333333334,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.729166666666664,
+        "noise_floor_dbfs": -28.099805848414636
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.29734844323753135,
+        "attack_flux": 0.3690727582683029,
+        "tail_flux": 0.293236524835271,
+        "hi_wash_to_lo_ratio_early": 0.9318532691546206,
+        "hi_early_to_attack_ratio": 0.6405300645823748,
+        "hi_late_to_early_ratio": 0.13791730406737573,
+        "tail_mod_rms_pct": 12.615925268668224,
+        "tail_p95_p5_db": 3.345498968600605,
+        "tail_max_autocorr_r": 0.8395738766779821,
+        "tail_max_autocorr_lag_ms": 115.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1953,
+          "energy_share_pct": 4.63
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 8.0164,
+          "energy_share_pct": 4.29
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.6464,
+          "energy_share_pct": 33.64
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.0555,
+          "energy_share_pct": 40.53
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.4193,
+          "energy_share_pct": 10.48
+        }
+      },
+      "sav_info": null,
+      "stick_info": {
+        "num_strikes": 9,
+        "total_bounces": 14,
+        "min_force_n": 0.0,
+        "mean_impulse_ns": 0.1196,
+        "mean_contact_ms": 1.057
+      }
+    }
+  ],
+  "plot_files": [
+    "outputs/plots/cy4/cy4_calibrated_vs_references_bell_edge.png",
+    "outputs/plots/cy4/cy4_calibrated_vs_references_bow.png",
+    "outputs/plots/cy4/cy4_overview_full_jazz_swing.png",
+    "outputs/plots/cy4/cy4_overview_natural_accented_ride.png",
+    "outputs/plots/cy4/cy4_ref_overview_avl_aax20_bow_hard.png",
+    "outputs/plots/cy4/cy4_ref_overview_drskit_ohr_bow_hard.png",
+    "outputs/plots/cy4/cy4_ref_vs_cy3_bell_third_octave.png",
+    "outputs/plots/cy4/cy4_ref_vs_cy3_bow_third_octave.png",
+    "outputs/plots/cy4/cy4_sav_numerical_audit.png",
+    "outputs/plots/cy4/cy4_tiers_and_presets_spectrum.png"
+  ]
+}

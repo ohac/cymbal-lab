@@ -1,0 +1,214 @@
+{
+  "version": "0.2.0-cy2",
+  "count": 52,
+  "wav_hashes": {
+    "outputs/wav/cy2/A01_cy1_baseline_512.wav": {
+      "sha256": "7d032cb66df048ffb0fa063241b575b090aebdb687b1c5063258bb03366ccae4",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/A02_cy1_baseline_2048.wav": {
+      "sha256": "fa6efbe9d01baaef08019c527a60f672b93eaa41fac4a9f4dd5b024762b2f8cb",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/A03_nested_d_512.wav": {
+      "sha256": "ca096bdd4867878ee534d316269f77c9862bf1a1afee726a6f7d568bdc86bd19",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/A04_nested_d_2048.wav": {
+      "sha256": "a66520d53e4b27f30a65ffaa6549920dc3c40485e69117ff2182d33b5ae2a32c",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/A05_stratified_c_512.wav": {
+      "sha256": "8598605329b8100021baa4fa42bff83c06b7e33789a1474e0b8da7417d4df057",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/B01_cy1_bow_medium.wav": {
+      "sha256": "d1c4ab9664ed058c9beaea935b5fdec0359013c72543e9ec73c8ab0ce3730e59",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/B02_damping_improved_bow_medium.wav": {
+      "sha256": "0bcf6129d2ccbc49b62711a73e239ea5c46f9f241ecc3dabd6a4edc20c95de19",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/B03_radiation_unbaffled_bow_medium.wav": {
+      "sha256": "054706637c31396b4fbddfde11596fbf21712226d6c336d7442c650ee446988d",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/B04_radiation_baffled_bow_medium.wav": {
+      "sha256": "88c86108380b4f9cea33267ce2a24a75cc8e9b6358bed78d55ad89e6206f0b8d",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/B05_damping_and_radiation_bow_medium.wav": {
+      "sha256": "733f3e590f8ba2e42afba2a78d324a075d082d3570ccb91f924133059494f60b",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C01_flat_plate_bell.wav": {
+      "sha256": "c45b3da26186e02ebe50bd3f12cd57d17bd8404011786560cf608cf1a17d29ed",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C01_flat_plate_bow.wav": {
+      "sha256": "cedf60334dd417ab57d6e2a07ada30f1cde5ef8a2b170138695328189c96394a",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C01_flat_plate_edge.wav": {
+      "sha256": "5d1b3a7d3f5b003fba799d6f9e653542c73801f223e59e744ed95736d06406bd",
+      "size_bytes": 720044
+    },
+    "outputs/wav/cy2/C02_curved_shell_bell.wav": {
+      "sha256": "253060a850bbb96d02d02bae96bb6dde9bfc33a346056560750278a2c659c8cc",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C02_curved_shell_bow.wav": {
+      "sha256": "8a6270401b564e236b2ae74d38b299a8ed993dd294596c45da39dfe3c80b6c62",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C03_bell_shell_bell.wav": {
+      "sha256": "6a258fa5233e559ea0153cbf201c98599a0877b90af7d116a1b5d088d08d2014",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C03_bell_shell_bow.wav": {
+      "sha256": "6e380a1c8d1ac7690d04ac39d76ec33347a1e704e83ede5af8244cc8b3f4d9bb",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C04_var_thick_shell_bell.wav": {
+      "sha256": "5841168e9b3e4f1d2e7b8d0c14f7870342dbb3acbb7a8e4e2d4813fb83077622",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C04_var_thick_shell_bow.wav": {
+      "sha256": "ba8b86968037be9fef17d414c8559888a77ca68211814447512c5e65880a7885",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/C04_var_thick_shell_edge.wav": {
+      "sha256": "3d572720e14c2ec50e470b0f9955a485a2cacb68846ff80a6eb6b0e07b55c986",
+      "size_bytes": 720044
+    },
+    "outputs/wav/cy2/D01_cy2_shell_jazz_swing_identical.wav": {
+      "sha256": "a8d95b10555ffd7328a5ed9f87cd471488e8c0dec34629f3b3771e8e02fae9ff",
+      "size_bytes": 1012115
+    },
+    "outputs/wav/cy2/D02_cy2_shell_accented_ride_identical.wav": {
+      "sha256": "2c518528125529478b89a874dde5e1147aec8c6cde37191b751750a4b096fb15",
+      "size_bytes": 1062680
+    },
+    "outputs/wav/cy2/D03_cy2_shell_soft_hard_mixed_identical.wav": {
+      "sha256": "62431558b95788c3e50229ea9dc17a2a35371ae963724f4b5bdf774c1c99e2e6",
+      "size_bytes": 916244
+    },
+    "outputs/wav/cy2/D04_cy2_shell_lingering_restrikes_identical.wav": {
+      "sha256": "5b1e62020b3dfeef9806793795e57b40ab513a023fa9832b3d721a998ab76561",
+      "size_bytes": 864044
+    },
+    "outputs/wav/cy2/D05_cy1_plate_jazz_swing_humanized.wav": {
+      "sha256": "0f538ba9173afe9eda584aa395f454f97f3df83f22cd4fbaf13014541490a355",
+      "size_bytes": 1012115
+    },
+    "outputs/wav/cy2/D06_cy2_shell_jazz_swing_humanized.wav": {
+      "sha256": "a83f99bd06b94345fbf0f753a195259490e5755145521c5a3d2675ccf886a1f8",
+      "size_bytes": 1012115
+    },
+    "outputs/wav/cy2/normalized/A01_cy1_baseline_512_norm_-1dBFS.wav": {
+      "sha256": "b8f14095106c53341b3a0f4e45fbb54416681b7fe4b9a67212c75c3aef4a7954",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/normalized/A02_cy1_baseline_2048_norm_-1dBFS.wav": {
+      "sha256": "d96c370333c57fe52695db100998996ed0f73a7ca9de28928ead3fad5e2aa5fe",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/normalized/A03_nested_d_512_norm_-1dBFS.wav": {
+      "sha256": "1e4935e219b5661d11b9056ee7b7b3871d9a17f89d613317730f9dadd0f562c2",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/normalized/A04_nested_d_2048_norm_-1dBFS.wav": {
+      "sha256": "3f24d3d38553987a95b5589073104a34ddab299840407a86fcb4950b422df8bb",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/normalized/A05_stratified_c_512_norm_-1dBFS.wav": {
+      "sha256": "9eb75284521b31fc41770879ed50fbcc6e508603d5135d81d561430f0e8957d5",
+      "size_bytes": 576044
+    },
+    "outputs/wav/cy2/normalized/B01_cy1_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "4c7e0680960982ac86515d5a5b2294fccce2ffbe91ce13ddf1bcdc4f5dd872f8",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/B02_damping_improved_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "b971f43a907d147b8e0bc56cacdf5e57354a01e8a460d588b7061981827aa0b3",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/B03_radiation_unbaffled_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "338fd5b1d0f9b7049fbc7a671bd4e9be755b83768a7b3883385de6ed5e00c4d7",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/B04_radiation_baffled_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "8184f5fb4e6bfa0f91ec8ba42712ae7d5daa49d294334efc9d374c5b8c451d4e",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/B05_damping_and_radiation_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "9754f00e591e311a2688d9abb6b860e7c5c1786c2d84eaa0f7ec98a86250869e",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C01_flat_plate_bell_norm_-1dBFS.wav": {
+      "sha256": "f6f6a0727fc6401b9372ec22e39156631c787b6ce598e2030ef9928cd74d0977",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C01_flat_plate_bow_norm_-1dBFS.wav": {
+      "sha256": "12ef6b093ad922994807cbf258698d6c734ec7f4cb4e74a53c6595ba24d3e792",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C01_flat_plate_edge_norm_-1dBFS.wav": {
+      "sha256": "77decad6a868a210a17872b945d0fd25b39f424277cb59098622b216fd4faa35",
+      "size_bytes": 720044
+    },
+    "outputs/wav/cy2/normalized/C02_curved_shell_bell_norm_-1dBFS.wav": {
+      "sha256": "940d6a987c0cd81c6d67863a4449945657afff34d96532f70af3a87940a67d85",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C02_curved_shell_bow_norm_-1dBFS.wav": {
+      "sha256": "26097c09e61a940b97911437caf9f199badae452aa97647e93d8881851286f1d",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C03_bell_shell_bell_norm_-1dBFS.wav": {
+      "sha256": "7056de0137b8d21dec86add1f23152f00c6a6332222b636cb8fd09850816ef78",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C03_bell_shell_bow_norm_-1dBFS.wav": {
+      "sha256": "031aad147a06b626fdf7790ae614faf99d7e464c6223cb5d88309ebf75447994",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C04_var_thick_shell_bell_norm_-1dBFS.wav": {
+      "sha256": "ba730bebeee57544931a7351caecbe056018d21e5fa0cded142bf5c0e3c93d7d",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C04_var_thick_shell_bow_norm_-1dBFS.wav": {
+      "sha256": "02d30eb82a11b4ae7e22c566d16128f8c2a3151639f4489ff9e02614a45cf5e5",
+      "size_bytes": 648044
+    },
+    "outputs/wav/cy2/normalized/C04_var_thick_shell_edge_norm_-1dBFS.wav": {
+      "sha256": "5282c960ef51c57f25198b50cb0d2bfc396623d65cfe9d9546ce62547c7b47a5",
+      "size_bytes": 720044
+    },
+    "outputs/wav/cy2/normalized/D01_cy2_shell_jazz_swing_identical_norm_-1dBFS.wav": {
+      "sha256": "e95ec5cee46120e3cd32b1e40d30774209a0c3088ffa13d89c1d96e4bd4d6e1b",
+      "size_bytes": 1012115
+    },
+    "outputs/wav/cy2/normalized/D02_cy2_shell_accented_ride_identical_norm_-1dBFS.wav": {
+      "sha256": "2f467be2d3d603d6a382602e8c152483802b15a9de238d259e95e48e81c6fc4f",
+      "size_bytes": 1062680
+    },
+    "outputs/wav/cy2/normalized/D03_cy2_shell_soft_hard_mixed_identical_norm_-1dBFS.wav": {
+      "sha256": "3bef4b1cabae1747a113cd804d8006eb45056211327498c0238399a3ba421557",
+      "size_bytes": 916244
+    },
+    "outputs/wav/cy2/normalized/D04_cy2_shell_lingering_restrikes_identical_norm_-1dBFS.wav": {
+      "sha256": "549dcbc91622cf3600e37855024aecdf1c0babe09573c4f892331758170c8e88",
+      "size_bytes": 864044
+    },
+    "outputs/wav/cy2/normalized/D05_cy1_plate_jazz_swing_humanized_norm_-1dBFS.wav": {
+      "sha256": "61fb7adfa6862207358e7ce6699aeb91fc66ac885eb08e0324e11deabbcbf89a",
+      "size_bytes": 1012115
+    },
+    "outputs/wav/cy2/normalized/D06_cy2_shell_jazz_swing_humanized_norm_-1dBFS.wav": {
+      "sha256": "606a06ac4d547cc35d78422ae0c277c7ee5804e52bbe7eb0788185840c0aac42",
+      "size_bytes": 1012115
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{"timestamp_utc": "2026-12-26T05:54:38+00:00", "stage": "A01_cy3_baseline_bow_med.wav", "status": "started", "os_threads": 1, "rss_mb": 194.52, "peak_rss_mb": 231.08}
+{"timestamp_utc": "2026-12-26T05:55:47+00:00", "stage": "A01_cy3_baseline_bow_med.wav", "status": "started", "os_threads": 1, "rss_mb": 187.21, "peak_rss_mb": 229.42}
+{"timestamp_utc": "2026-12-26T05:56:17+00:00", "stage": "A01_cy3_baseline_bow_med.wav", "status": "completed", "os_threads": 1, "rss_mb": 207.84, "peak_rss_mb": 229.42, "render_time_s": 14.012}
+{"timestamp_utc": "2026-12-26T05:56:17+00:00", "stage": "A02_cy4_calibrated_bow_soft.wav", "status": "started", "os_threads": 1, "rss_mb": 210.27, "peak_rss_mb": 229.42}
+{"timestamp_utc": "2026-12-26T05:56:32+00:00", "stage": "A02_cy4_calibrated_bow_soft.wav", "status": "completed", "os_threads": 1, "rss_mb": 210.27, "peak_rss_mb": 229.42, "render_time_s": 14.691}
+{"timestamp_utc": "2026-12-26T05:56:32+00:00", "stage": "A03_cy4_calibrated_bow_med.wav", "status": "started", "os_threads": 1, "rss_mb": 210.28, "peak_rss_mb": 229.42}
+{"timestamp_utc": "2026-12-26T05:56:47+00:00", "stage": "A03_cy4_calibrated_bow_med.wav", "status": "completed", "os_threads": 1, "rss_mb": 210.28, "peak_rss_mb": 229.42, "render_time_s": 14.554}
+{"timestamp_utc": "2026-12-26T05:56:47+00:00", "stage": "A04_cy4_calibrated_bow_hard.wav", "status": "started", "os_threads": 1, "rss_mb": 213.14, "peak_rss_mb": 229.42}
+{"timestamp_utc": "2026-12-26T05:57:01+00:00", "stage": "A04_cy4_calibrated_bow_hard.wav", "status": "completed", "os_threads": 1, "rss_mb": 213.14, "peak_rss_mb": 229.42, "render_time_s": 14.702}
+{"timestamp_utc": "2026-12-26T05:57:02+00:00", "stage": "A05_cy4_calibrated_bell_med.wav", "status": "started", "os_threads": 1, "rss_mb": 224.96, "peak_rss_mb": 229.42}
+{"timestamp_utc": "2026-12-26T05:57:16+00:00", "stage": "A05_cy4_calibrated_bell_med.wav", "status": "completed", "os_threads": 1, "rss_mb": 224.96, "peak_rss_mb": 229.42, "render_time_s": 14.581}
+{"timestamp_utc": "2026-12-26T05:57:17+00:00", "stage": "A06_cy4_calibrated_edge_med.wav", "status": "started", "os_threads": 1, "rss_mb": 224.97, "peak_rss_mb": 229.42}
+{"timestamp_utc": "2026-12-26T05:57:31+00:00", "stage": "A06_cy4_calibrated_edge_med.wav", "status": "completed", "os_threads": 1, "rss_mb": 224.97, "peak_rss_mb": 229.42, "render_time_s": 14.635}
+{"timestamp_utc": "2026-12-26T05:57:31+00:00", "stage": "B01_cy4_light_jazz_swing.wav", "status": "started", "os_threads": 1, "rss_mb": 227.91, "peak_rss_mb": 229.42}
+{"timestamp_utc": "2026-12-26T05:57:32+00:00", "stage": "B01_cy4_light_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 227.97, "peak_rss_mb": 229.42, "render_time_s": 0.049}
+{"timestamp_utc": "2026-12-26T05:57:32+00:00", "stage": "B02_cy4_standard_jazz_swing.wav", "status": "started", "os_threads": 1, "rss_mb": 245.96, "peak_rss_mb": 255.55}
+{"timestamp_utc": "2026-12-26T05:57:32+00:00", "stage": "B02_cy4_standard_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 245.97, "peak_rss_mb": 255.55, "render_time_s": 0.093}
+{"timestamp_utc": "2026-12-26T05:57:32+00:00", "stage": "B03_cy4_full_jazz_swing.wav", "status": "started", "os_threads": 1, "rss_mb": 255.23, "peak_rss_mb": 261.91}
+{"timestamp_utc": "2026-12-26T05:57:59+00:00", "stage": "B03_cy4_full_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 255.25, "peak_rss_mb": 278.22, "render_time_s": 26.111}
+{"timestamp_utc": "2026-12-26T05:57:59+00:00", "stage": "C02_preset_dark_jazz_ride_jazz_swing.wav", "status": "started", "os_threads": 1, "rss_mb": 262.41, "peak_rss_mb": 278.22}
+{"timestamp_utc": "2026-12-26T05:58:25+00:00", "stage": "C02_preset_dark_jazz_ride_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 262.43, "peak_rss_mb": 285.4, "render_time_s": 25.954}
+{"timestamp_utc": "2026-12-26T05:58:26+00:00", "stage": "C03_preset_defined_ride_jazz_swing.wav", "status": "started", "os_threads": 1, "rss_mb": 261.41, "peak_rss_mb": 285.4}
+{"timestamp_utc": "2026-12-26T05:58:52+00:00", "stage": "C03_preset_defined_ride_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 261.42, "peak_rss_mb": 285.4, "render_time_s": 26.224}
+{"timestamp_utc": "2026-12-26T05:58:52+00:00", "stage": "D01_cy4_natural_accented_ride.wav", "status": "started", "os_threads": 1, "rss_mb": 272.75, "peak_rss_mb": 285.4}
+{"timestamp_utc": "2026-12-26T05:59:20+00:00", "stage": "D01_cy4_natural_accented_ride.wav", "status": "completed", "os_threads": 1, "rss_mb": 272.76, "peak_rss_mb": 295.77, "render_time_s": 27.677}
+{"timestamp_utc": "2026-12-26T05:59:20+00:00", "stage": "D02_cy4_natural_soft_hard_mixed.wav", "status": "started", "os_threads": 1, "rss_mb": 263.46, "peak_rss_mb": 295.77}
+{"timestamp_utc": "2026-12-26T05:59:44+00:00", "stage": "D02_cy4_natural_soft_hard_mixed.wav", "status": "completed", "os_threads": 1, "rss_mb": 263.47, "peak_rss_mb": 295.77, "render_time_s": 23.466}
+{"timestamp_utc": "2026-12-26T05:59:44+00:00", "stage": "D03_cy4_natural_lingering_restrikes.wav", "status": "started", "os_threads": 1, "rss_mb": 269.16, "peak_rss_mb": 295.77}
+{"timestamp_utc": "2026-12-26T06:00:06+00:00", "stage": "D03_cy4_natural_lingering_restrikes.wav", "status": "completed", "os_threads": 1, "rss_mb": 269.17, "peak_rss_mb": 295.77, "render_time_s": 22.379}
+{"timestamp_utc": "2026-12-26T06:00:07+00:00", "stage": "D04_cy4_dark_jazz_accented_ride.wav", "status": "started", "os_threads": 1, "rss_mb": 275.61, "peak_rss_mb": 295.77}
+{"timestamp_utc": "2026-12-26T06:00:34+00:00", "stage": "D04_cy4_dark_jazz_accented_ride.wav", "status": "completed", "os_threads": 1, "rss_mb": 275.62, "peak_rss_mb": 298.67, "render_time_s": 26.993}
+{"timestamp_utc": "2026-12-26T06:02:08+00:00", "stage": "B04_cy4_minimal_hertz_jazz_swing.wav", "status": "started", "os_threads": 1, "rss_mb": 249.34, "peak_rss_mb": 278.57}
+{"timestamp_utc": "2026-12-26T06:02:08+00:00", "stage": "B04_cy4_minimal_hertz_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 249.42, "peak_rss_mb": 278.57, "render_time_s": 0.092}
+{"timestamp_utc": "2026-12-26T06:02:11+00:00", "stage": "D05_cy4_minimal_hertz_lingering_restrikes.wav", "status": "started", "os_threads": 1, "rss_mb": 260.05, "peak_rss_mb": 299.16}
+{"timestamp_utc": "2026-12-26T06:02:11+00:00", "stage": "D05_cy4_minimal_hertz_lingering_restrikes.wav", "status": "completed", "os_threads": 1, "rss_mb": 260.06, "peak_rss_mb": 299.16, "render_time_s": 0.071}

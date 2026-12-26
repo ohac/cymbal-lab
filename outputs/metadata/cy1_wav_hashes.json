@@ -1,0 +1,142 @@
+{
+  "version": "0.1.0-cy1",
+  "count": 34,
+  "wav_hashes": {
+    "outputs/wav/compare_model_a_empirical_bell_medium.wav": {
+      "sha256": "6a73f7a46fd59daad37c83ac9f38a01be25a9d2e436d3f0b1712fc377a8c85e0",
+      "size_bytes": 648044
+    },
+    "outputs/wav/compare_model_a_empirical_bow_medium.wav": {
+      "sha256": "472ee8526a5988c572ca6ae2f436815c74a292287285f5aa10bdfd4a286d5024",
+      "size_bytes": 648044
+    },
+    "outputs/wav/compare_model_a_empirical_edge_medium.wav": {
+      "sha256": "0b29ff835fec8793c29f9891e5fd3d89689d456e3626f8a7606a81febc59c2c8",
+      "size_bytes": 648044
+    },
+    "outputs/wav/compare_model_a_empirical_jazz_swing.wav": {
+      "sha256": "36810445f1f21dc1bc6c07da164e5f052a36046090e04daed3b6a0c504adba72",
+      "size_bytes": 1012115
+    },
+    "outputs/wav/experimental/compare_bow_medium_with_stick_noise.wav": {
+      "sha256": "c84ebbec4b5b98039e312bd9b84bacefbbdc8a9a68bbffe19b17abef6b7f3817",
+      "size_bytes": 648044
+    },
+    "outputs/wav/experimental/compare_stick_noise_only.wav": {
+      "sha256": "4c822472b193cf29572b38b689e14e7a32d2dd6b41b99e72e9bebfe51c900c86",
+      "size_bytes": 648044
+    },
+    "outputs/wav/experimental/exp_empirical_nonlinear_bow_hard.wav": {
+      "sha256": "c904f8df9fa38f7a51bfec2883c6314765770ef2a2ee5b2da2b48644ac420543",
+      "size_bytes": 720044
+    },
+    "outputs/wav/modes_0032_bow_medium.wav": {
+      "sha256": "769fc8a8b8a2a69a39580a309042e98970c8b44fd29bad9ecd37231946b058fa",
+      "size_bytes": 576044
+    },
+    "outputs/wav/modes_0128_bow_medium.wav": {
+      "sha256": "5637a0f167f65646fef616ea38309bd3028a49a728854d5f9e36456979e9ad1e",
+      "size_bytes": 576044
+    },
+    "outputs/wav/modes_0512_bow_medium.wav": {
+      "sha256": "7d032cb66df048ffb0fa063241b575b090aebdb687b1c5063258bb03366ccae4",
+      "size_bytes": 576044
+    },
+    "outputs/wav/modes_2048_bow_medium.wav": {
+      "sha256": "fa6efbe9d01baaef08019c527a60f672b93eaa41fac4a9f4dd5b024762b2f8cb",
+      "size_bytes": 576044
+    },
+    "outputs/wav/normalized/compare_model_a_empirical_bell_medium_norm_-1dBFS.wav": {
+      "sha256": "5260e3d01f5ddaefc5f444dff6066e8d01d06eb80aac22aaed1d38423b9c15ce",
+      "size_bytes": 648044
+    },
+    "outputs/wav/normalized/compare_model_a_empirical_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "e88de4d9c5e98ddf67a24a4a44cb1319a9d88ef25260977ad44b256cde8a8119",
+      "size_bytes": 648044
+    },
+    "outputs/wav/normalized/compare_model_a_empirical_edge_medium_norm_-1dBFS.wav": {
+      "sha256": "0c14fd75297dfdf811a1688438ea82bcd2b786d860676caeef85841e4a852b25",
+      "size_bytes": 648044
+    },
+    "outputs/wav/normalized/modes_0032_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "38a2a80d6ef4d28205bb89c22458df957bd06dbe671c046ec295e6e13489362d",
+      "size_bytes": 576044
+    },
+    "outputs/wav/normalized/modes_0128_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "4ff377eb61222cd079cb9a2e3aa750487cf1d811ca012160347fb64c663c29e2",
+      "size_bytes": 576044
+    },
+    "outputs/wav/normalized/modes_0512_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "b8f14095106c53341b3a0f4e45fbb54416681b7fe4b9a67212c75c3aef4a7954",
+      "size_bytes": 576044
+    },
+    "outputs/wav/normalized/modes_2048_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "d96c370333c57fe52695db100998996ed0f73a7ca9de28928ead3fad5e2aa5fe",
+      "size_bytes": 576044
+    },
+    "outputs/wav/normalized/single_bell_medium_norm_-1dBFS.wav": {
+      "sha256": "c3b9fdf97cceae3f8127a265a21973b450ba6d8f03c2386ebf705ae417bc4ae5",
+      "size_bytes": 648044
+    },
+    "outputs/wav/normalized/single_bow_hard_norm_-1dBFS.wav": {
+      "sha256": "83f7c74517efcc6f05b5c2de12a0fd677756ab46ef8cd0a14c169fc3b4ca6210",
+      "size_bytes": 720044
+    },
+    "outputs/wav/normalized/single_bow_medium_norm_-1dBFS.wav": {
+      "sha256": "4c7e0680960982ac86515d5a5b2294fccce2ffbe91ce13ddf1bcdc4f5dd872f8",
+      "size_bytes": 648044
+    },
+    "outputs/wav/normalized/single_bow_soft_norm_-1dBFS.wav": {
+      "sha256": "b12cbf9765d8375b79fc3c9085afabe72b9d0fcb45c792192ed1e15b42d79b44",
+      "size_bytes": 576044
+    },
+    "outputs/wav/normalized/single_edge_medium_norm_-1dBFS.wav": {
+      "sha256": "51e2f3ccabbbfbf6497b0b22d9c51378e7f5c217b08720c7409054b26c797334",
+      "size_bytes": 720044
+    },
+    "outputs/wav/pattern_accented_ride.wav": {
+      "sha256": "8aa3f21d217440c0ff5bf25fa58c1ca79a509fda711be975adc4f2658d6ffa37",
+      "size_bytes": 1062680
+    },
+    "outputs/wav/pattern_jazz_swing_ride.wav": {
+      "sha256": "d80061a0e79c4d50770d13db0a6005773fa37ddc4fdc30867738830169c1e66e",
+      "size_bytes": 1012115
+    },
+    "outputs/wav/pattern_lingering_restrikes.wav": {
+      "sha256": "f2aa5900568585cf0bdf3ace2216907c84932844f067ee4c23cefe4901d940b1",
+      "size_bytes": 864044
+    },
+    "outputs/wav/pattern_soft_hard_mixed.wav": {
+      "sha256": "3cd84da9a1cfd7752ed77b5052cd2423357361b0ad2dc286cd4f81e0f8464bce",
+      "size_bytes": 916244
+    },
+    "outputs/wav/pattern_steady_ride.wav": {
+      "sha256": "20abf0d7198bd629bd8daac118ab44c26fe7beb7e65f138d6326959a3529bd64",
+      "size_bytes": 962879
+    },
+    "outputs/wav/single_bell_medium.wav": {
+      "sha256": "e53e5d58f34aff3928b9b59f6106f809f6a5906937c9f213f3c1eec300088326",
+      "size_bytes": 648044
+    },
+    "outputs/wav/single_bow_hard.wav": {
+      "sha256": "0eb9ad1dea4359d39104fcbe4e190f9801a9999cae348f95f47eedc47bca1618",
+      "size_bytes": 720044
+    },
+    "outputs/wav/single_bow_long_decay.wav": {
+      "sha256": "2d741303dd1b69faf4c4730c320e7750bfed4603ea368865c78d4e66e8103711",
+      "size_bytes": 1440044
+    },
+    "outputs/wav/single_bow_medium.wav": {
+      "sha256": "d1c4ab9664ed058c9beaea935b5fdec0359013c72543e9ec73c8ab0ce3730e59",
+      "size_bytes": 648044
+    },
+    "outputs/wav/single_bow_soft.wav": {
+      "sha256": "e17a6ff1c79ee651798b647bd0d29f1ebaec11eca322f15b3d76760fb6563b06",
+      "size_bytes": 576044
+    },
+    "outputs/wav/single_edge_medium.wav": {
+      "sha256": "05baa5e72a531bf9a20059f914261b7f38b91a43a85824df73a0530b6f491910",
+      "size_bytes": 720044
+    }
+  }
+}

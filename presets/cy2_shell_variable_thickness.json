@@ -1,0 +1,51 @@
+{
+  "name": "cy2_shell_variable_thickness",
+  "phase": "CY2",
+  "description": "Virtual axisymmetric 20-inch jazz ride shell: raised bell dome + arched bow + realistic radial thickness taper (2.0 mm bell -> 1.25 mm bow -> 0.72 mm edge, ~2.0 kg B20 bronze). Virtual geometry, not laser-scanned.",
+  "is_virtual_geometry": true,
+  "shell_geometry": {
+    "profile_type": "variable_thickness_shell",
+    "outer_diameter_m": 0.508,
+    "center_hole_diameter_m": 0.0127,
+    "bell_radius_m": 0.064,
+    "bell_height_m": 0.024,
+    "bow_arch_height_m": 0.022,
+    "edge_lip_droop_m": 0.002,
+    "thickness_bell_m": 0.00200,
+    "thickness_bow_m": 0.00125,
+    "thickness_edge_m": 0.00072,
+    "center_support": "pinned_felt",
+    "mount_collar_radius_m": 0.022,
+    "mount_trans_stiffness": 150000.0,
+    "mount_rot_stiffness": 80.0,
+    "density_kg_m3": 8700.0,
+    "youngs_modulus_pa": 85100000000.0,
+    "poissons_ratio": 0.36,
+    "air_speed_m_s": 343.0,
+    "num_elements": 48
+  },
+  "synthesis": {
+    "sample_rate": 48000,
+    "seed": 42,
+    "mode_count": 512,
+    "selection_strategy": "nested_pair_preserving",
+    "asymmetry_split_ratio": 0.0025,
+    "output_gain": 3.2
+  },
+  "damping": {
+    "variant": "band_distribution",
+    "base_decay_rate": 0.90,
+    "freq_decay_slope": 0.50,
+    "freq_decay_exponent": 0.92,
+    "ref_freq_hz": 1000.0,
+    "mode_decay_variation": 0.06,
+    "low_freq_mount_boost": 1.10,
+    "max_variation_sigma": 0.25
+  },
+  "radiation": {
+    "model": "rayleigh_unbaffled",
+    "observer_elevation_deg": 38.0,
+    "unbaffled_ka_cutoff": 1.8,
+    "high_freq_rolloff_hz": 16500.0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "jazz_ride_empirical",
+  "description": "CY1 Model A: Empirical inharmonic modal baseline (non-PDE). Frequencies are generated from a deterministic quasi-uniform density law with inharmonic dispersion; no plate PDE parameters are exposed.",
+  "synthesis": {
+    "model_type": "empirical_inharmonic",
+    "sample_rate": 48000,
+    "seed": 42,
+    "mode_count": 512,
+    "nyquist_margin": 0.45,
+    "mode_selection": "full_band_subsample",
+    "output_gain": 3.2
+  },
+  "empirical_modal": {
+    "min_freq_hz": 110.0,
+    "max_freq_hz": 21600.0,
+    "density_exponent": 1.05,
+    "jitter_ratio": 0.35
+  },
+  "damping": {
+    "base_decay_rate": 0.85,
+    "freq_decay_slope": 0.52,
+    "freq_decay_exponent": 0.90,
+    "ref_freq_hz": 1000.0,
+    "mode_decay_variation": 0.22
+  },
+  "radiation": {
+    "mode": "empirical_tilt",
+    "low_freq_floor": 0.04,
+    "rolloff_exponent": 1.5,
+    "high_freq_rolloff_hz": 16500.0,
+    "coincidence_ref_hz": 12000.0
+  },
+  "strike_defaults": {
+    "stick_hardness": 0.68,
+    "contact_time_ms_base": 0.18,
+    "strike_angle_rad": 0.0,
+    "noise_mix": 0.0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "phase": "CY5.5-supplement",
+  "count": 16,
+  "sha256": {
+    "outputs/wav/cy55_supp/S01_ride_cy4_std_drift_only_swing.wav": "4bcfaf525dd6cd0bf9d85be39c45c6190158eb05353ae829f06138862cbbeef8",
+    "outputs/wav/cy55_supp/S02_ride_cy4_std_drift_only_restrikes.wav": "5dc3317714cb581d03c1cdbe8b87759d8e3be5dbffc0e644cec2baf188eedf72",
+    "outputs/wav/cy55_supp/S03_ride_sizzle_rivet_mild.wav": "95a2b59f09cb89089147d179c8a94614a160a1930c4df826b001badbeead9b6a",
+    "outputs/wav/cy55_supp/S04_ride_sizzle_rivet_med.wav": "6dc94b66c72e35d9d4cf0f31a64403fbb94ffba444a4e65e86efb8daf6d98efb",
+    "outputs/wav/cy55_supp/S05_ride_sizzle_chain.wav": "a5e01d40b615bab45084eab4d3be31fc74e7c1ccb965c3beecb7c3046409e532",
+    "outputs/wav/cy55_supp/S06_ride_sizzle_brush.wav": "fd241a65024df2c25aa65f5598323dc4cafb7bd39662e807673017f5bbb9849b",
+    "outputs/wav/cy55_supp/S07_ride_sizzle_mallet.wav": "a54b1bb0d9a8c54e18bc0595dcb0303a06ce29d7c17949cab77138fbc25dc13f",
+    "outputs/wav/cy55_supp/S08_ride_brush_jazz_swing_v2.wav": "4e188fe9440a5673ee6ebe42e0ebad7857a0921f7ea409d10d66237faada6d7b",
+    "outputs/wav/cy55_supp/normalized/S01_ride_cy4_std_drift_only_swing_norm_-1dBFS.wav": "aafb3a3d67335ccd839d243d3aee51a55fa952a625330354014663e7006ee745",
+    "outputs/wav/cy55_supp/normalized/S02_ride_cy4_std_drift_only_restrikes_norm_-1dBFS.wav": "69a61b7d08b8d21a47dac26a65bc0e81e3e13b603c764924f2270eedd14b9955",
+    "outputs/wav/cy55_supp/normalized/S03_ride_sizzle_rivet_mild_norm_-1dBFS.wav": "c2ee1fcc9ca7568ca993c8b9f10f9d765514f146086efc1219a855c8e63f3513",
+    "outputs/wav/cy55_supp/normalized/S04_ride_sizzle_rivet_med_norm_-1dBFS.wav": "52891ca4e6c3e94052d8f608e83a64f4de85a3462edb91dce84b912f872aef2f",
+    "outputs/wav/cy55_supp/normalized/S05_ride_sizzle_chain_norm_-1dBFS.wav": "ee3445306d39c564ea047b1663aa099dbb3816cd9e47236e2ecefc38a371deff",
+    "outputs/wav/cy55_supp/normalized/S06_ride_sizzle_brush_norm_-1dBFS.wav": "b8618f22707e8dcadf14fae75eb05d6883dc0f29932438f6f06a25485f684952",
+    "outputs/wav/cy55_supp/normalized/S07_ride_sizzle_mallet_norm_-1dBFS.wav": "ae45231b03466950b2560c44bbd2f77258a542fb312bdf01990d6fbef24588cf",
+    "outputs/wav/cy55_supp/normalized/S08_ride_brush_jazz_swing_v2_norm_-1dBFS.wav": "331194428d45d081e6525b1af9fd00746636b8cda716070e9c340579727f44e0"
+  }
+}

@@ -1,0 +1,18 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Large regenerable synthesis outputs & FEM caches (hashes tracked in outputs/metadata/)
+/outputs/wav/
+/outputs/cache/
+/outputs/plots/
+
+# Temporary / editor files
+*.tmp
+*.swp
+.DS_Store

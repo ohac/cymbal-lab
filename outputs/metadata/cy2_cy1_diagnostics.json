@@ -1,0 +1,628 @@
+{
+  "modes_512_vs_2048": {
+    "common_modes_512_2048": 496,
+    "only_in_512": 16,
+    "only_in_2048": 1552,
+    "shared_mode_t60_mean_rel_diff_due_to_rng_order": 0.26024701112057813,
+    "shared_mode_t60_max_rel_diff_due_to_rng_order": 1.4447887100441899,
+    "by_mode_count": {
+      "32": {
+        "pair_stats": {
+          "intact_pairs": 4,
+          "broken_singletons": 23,
+          "total_ns": 27
+        },
+        "median_spacing_hz": 922.2016260892401,
+        "beating_neighbor_pairs_0p3_15hz": 3,
+        "total_e0": 0.0009112273065077271,
+        "total_e_integrated": 0.00022302473306286274,
+        "attack_rms_dbfs": -24.73150775407994,
+        "wash_rms_dbfs": -41.25014712300641,
+        "attack_centroid_hz": 4689.2842781154595,
+        "wash_centroid_hz": 2277.411369237968,
+        "bands": {
+          "Low (100-400 Hz)": {
+            "mode_count": 0,
+            "density_per_khz": 0.0,
+            "energy_t0_share_pct": 0.0,
+            "energy_t1p5_share_pct": 0.0,
+            "energy_integrated_share_pct": 0.0,
+            "energy_t0_abs": 0.0,
+            "mean_t60_s": 0.0
+          },
+          "Low-Mid (400-1.2 kHz)": {
+            "mode_count": 1,
+            "density_per_khz": 1.25,
+            "energy_t0_share_pct": 0.0,
+            "energy_t1p5_share_pct": 0.0,
+            "energy_integrated_share_pct": 0.0,
+            "energy_t0_abs": 0.0,
+            "mean_t60_s": 5.673567016941371
+          },
+          "Mid (1.2-3.5 kHz)": {
+            "mode_count": 2,
+            "density_per_khz": 0.8695652173913044,
+            "energy_t0_share_pct": 23.6540289881471,
+            "energy_t1p5_share_pct": 97.0618512336951,
+            "energy_integrated_share_pct": 44.67889595494973,
+            "energy_t0_abs": 0.0002155419712292498,
+            "mean_t60_s": 4.7891061523324385
+          },
+          "High-Mid (3.5-8 kHz)": {
+            "mode_count": 5,
+            "density_per_khz": 1.1111111111111112,
+            "energy_t0_share_pct": 75.46157727542642,
+            "energy_t1p5_share_pct": 2.7476475751480463,
+            "energy_integrated_share_pct": 55.009645099531255,
+            "energy_t0_abs": 0.0006876264980551153,
+            "mean_t60_s": 2.0002710057359305
+          },
+          "Air/Shimmer (8-20 kHz)": {
+            "mode_count": 13,
+            "density_per_khz": 1.0833333333333333,
+            "energy_t0_share_pct": 0.8514754546911832,
+            "energy_t1p5_share_pct": 9.091835604044557e-07,
+            "energy_integrated_share_pct": 0.24195946551398115,
+            "energy_t0_abs": 7.758876851356892e-06,
+            "mean_t60_s": 1.1084188741700869
+          }
+        }
+      },
+      "128": {
+        "pair_stats": {
+          "intact_pairs": 4,
+          "broken_singletons": 118,
+          "total_ns": 122
+        },
+        "median_spacing_hz": 176.80369411933134,
+        "beating_neighbor_pairs_0p3_15hz": 3,
+        "total_e0": 0.00038244294191263885,
+        "total_e_integrated": 8.690602332479255e-05,
+        "attack_rms_dbfs": -28.57770843660452,
+        "wash_rms_dbfs": -46.117497558554554,
+        "attack_centroid_hz": 5119.976429767059,
+        "wash_centroid_hz": 2099.8458530284774,
+        "bands": {
+          "Low (100-400 Hz)": {
+            "mode_count": 2,
+            "density_per_khz": 6.666666666666667,
+            "energy_t0_share_pct": 0.3845169194499043,
+            "energy_t1p5_share_pct": 4.873711770361488,
+            "energy_integrated_share_pct": 0.93185563467233,
+            "energy_t0_abs": 1.4705578188960658e-06,
+            "mean_t60_s": 9.017860723115147
+          },
+          "Low-Mid (400-1.2 kHz)": {
+            "mode_count": 4,
+            "density_per_khz": 5.0,
+            "energy_t0_share_pct": 5.342089997340934,
+            "energy_t1p5_share_pct": 25.3695441206818,
+            "energy_integrated_share_pct": 9.51616667178951,
+            "energy_t0_abs": 2.0430446145451477e-05,
+            "mean_t60_s": 4.888191816350983
+          },
+          "Mid (1.2-3.5 kHz)": {
+            "mode_count": 14,
+            "density_per_khz": 6.086956521739131,
+            "energy_t0_share_pct": 24.836008584159824,
+            "energy_t1p5_share_pct": 64.31112595460992,
+            "energy_integrated_share_pct": 37.89917256733784,
+            "energy_t0_abs": 9.498356188293635e-05,
+            "mean_t60_s": 3.5378768869524495
+          },
+          "High-Mid (3.5-8 kHz)": {
+            "mode_count": 24,
+            "density_per_khz": 5.333333333333333,
+            "energy_t0_share_pct": 61.11780758822147,
+            "energy_t1p5_share_pct": 5.186037904754691,
+            "energy_integrated_share_pct": 46.95966817927932,
+            "energy_t0_abs": 0.0002337407413729002,
+            "mean_t60_s": 2.1006061331590664
+          },
+          "Air/Shimmer (8-20 kHz)": {
+            "mode_count": 66,
+            "density_per_khz": 5.5,
+            "energy_t0_share_pct": 8.232734082226518,
+            "energy_t1p5_share_pct": 0.05137386258510312,
+            "energy_integrated_share_pct": 4.634192324023562,
+            "energy_t0_abs": 3.148551042391158e-05,
+            "mean_t60_s": 1.1128118509820495
+          }
+        }
+      },
+      "512": {
+        "pair_stats": {
+          "intact_pairs": 49,
+          "broken_singletons": 409,
+          "total_ns": 458
+        },
+        "median_spacing_hz": 38.74890133808549,
+        "beating_neighbor_pairs_0p3_15hz": 14,
+        "total_e0": 0.0007443197646484563,
+        "total_e_integrated": 0.00013986124413404617,
+        "attack_rms_dbfs": -25.89774098501413,
+        "wash_rms_dbfs": -46.073331939679974,
+        "attack_centroid_hz": 5537.506377151661,
+        "wash_centroid_hz": 3111.4313239105713,
+        "bands": {
+          "Low (100-400 Hz)": {
+            "mode_count": 8,
+            "density_per_khz": 26.666666666666668,
+            "energy_t0_share_pct": 0.4509728313466312,
+            "energy_t1p5_share_pct": 15.630629505116158,
+            "energy_integrated_share_pct": 1.1866567790748102,
+            "energy_t0_abs": 3.3566799169077254e-06,
+            "mean_t60_s": 7.031433929075472
+          },
+          "Low-Mid (400-1.2 kHz)": {
+            "mode_count": 19,
+            "density_per_khz": 23.75,
+            "energy_t0_share_pct": 0.8109483795453285,
+            "energy_t1p5_share_pct": 13.747063575850852,
+            "energy_integrated_share_pct": 1.768040753675171,
+            "energy_t0_abs": 6.036049070052259e-06,
+            "mean_t60_s": 5.5954337252651785
+          },
+          "Mid (1.2-3.5 kHz)": {
+            "mode_count": 56,
+            "density_per_khz": 24.347826086956523,
+            "energy_t0_share_pct": 27.99464908797681,
+            "energy_t1p5_share_pct": 50.499020852964534,
+            "energy_integrated_share_pct": 35.085010861760495,
+            "energy_t0_abs": 0.0002083697062057902,
+            "mean_t60_s": 3.4382438298491698
+          },
+          "High-Mid (3.5-8 kHz)": {
+            "mode_count": 105,
+            "density_per_khz": 23.333333333333332,
+            "energy_t0_share_pct": 65.23059730116627,
+            "energy_t1p5_share_pct": 19.865584899282016,
+            "energy_integrated_share_pct": 58.7145852075564,
+            "energy_t0_abs": 0.00048552422831082314,
+            "mean_t60_s": 2.147669406528089
+          },
+          "Air/Shimmer (8-20 kHz)": {
+            "mode_count": 278,
+            "density_per_khz": 23.166666666666668,
+            "energy_t0_share_pct": 5.464589605452695,
+            "energy_t1p5_share_pct": 0.17018498889641187,
+            "energy_integrated_share_pct": 3.2231692815852666,
+            "energy_t0_abs": 4.0674020490309506e-05,
+            "mean_t60_s": 1.1487330184765723
+          }
+        }
+      },
+      "2048": {
+        "pair_stats": {
+          "intact_pairs": 970,
+          "broken_singletons": 81,
+          "total_ns": 1051
+        },
+        "median_spacing_hz": 7.694184347745249,
+        "beating_neighbor_pairs_0p3_15hz": 1533,
+        "total_e0": 0.0007393269554464073,
+        "total_e_integrated": 0.00014502795184855673,
+        "attack_rms_dbfs": -26.029333260374884,
+        "wash_rms_dbfs": -45.0520925414483,
+        "attack_centroid_hz": 5277.3178590664975,
+        "wash_centroid_hz": 2670.808408796479,
+        "bands": {
+          "Low (100-400 Hz)": {
+            "mode_count": 33,
+            "density_per_khz": 110.0,
+            "energy_t0_share_pct": 0.4458373511255055,
+            "energy_t1p5_share_pct": 8.211775059430794,
+            "energy_integrated_share_pct": 1.1766338516264272,
+            "energy_t0_abs": 3.2961957143191084e-06,
+            "mean_t60_s": 6.435699754710794
+          },
+          "Low-Mid (400-1.2 kHz)": {
+            "mode_count": 77,
+            "density_per_khz": 96.25,
+            "energy_t0_share_pct": 3.096672454184944,
+            "energy_t1p5_share_pct": 25.466339039034903,
+            "energy_integrated_share_pct": 6.0912703780014175,
+            "energy_t0_abs": 2.289453417567309e-05,
+            "mean_t60_s": 5.289117529460422
+          },
+          "Mid (1.2-3.5 kHz)": {
+            "mode_count": 228,
+            "density_per_khz": 99.1304347826087,
+            "energy_t0_share_pct": 28.44131830806801,
+            "energy_t1p5_share_pct": 56.735052400555205,
+            "energy_integrated_share_pct": 37.2337879710668,
+            "energy_t0_abs": 0.00021027433273586085,
+            "mean_t60_s": 3.6800831546763693
+          },
+          "High-Mid (3.5-8 kHz)": {
+            "mode_count": 426,
+            "density_per_khz": 94.66666666666667,
+            "energy_t0_share_pct": 62.29358921500407,
+            "energy_t1p5_share_pct": 9.410587654456744,
+            "energy_integrated_share_pct": 52.350470440082425,
+            "energy_t0_abs": 0.0004605532965815811,
+            "mean_t60_s": 2.166904202414277
+          },
+          "Air/Shimmer (8-20 kHz)": {
+            "mode_count": 1127,
+            "density_per_khz": 93.91666666666667,
+            "energy_t0_share_pct": 5.6669874591227405,
+            "energy_t1p5_share_pct": 0.037593555617366936,
+            "energy_integrated_share_pct": 3.115230647243372,
+            "energy_t0_abs": 4.189756584706187e-05,
+            "mean_t60_s": 1.1446538391959165
+          }
+        }
+      }
+    }
+  },
+  "bow_medium_tail": {
+    "blas_vs_naive_max_err": 7.234317311866079e-14,
+    "blas_vs_naive_rel_err": 4.84226920994076e-13,
+    "block_boundary_93p75hz_peak_to_median_ratio": 2.6620946646190147,
+    "tail_envelope_mod_rms_depth": 0.1453056029930268,
+    "tail_envelope_p95_p5_db": 3.8778781521075336,
+    "tail_autocorr_strongest_lag_s": 0.045,
+    "tail_autocorr_strongest_val": 0.7060647003345374,
+    "top_modulation_peaks": [
+      {
+        "mod_freq_hz": 0.37037037037037035,
+        "period_ms": 2700.0,
+        "depth": 0.06010339498473302
+      },
+      {
+        "mod_freq_hz": 0.7407407407407407,
+        "period_ms": 1350.0,
+        "depth": 0.022593663092521577
+      },
+      {
+        "mod_freq_hz": 14.814814814814813,
+        "period_ms": 67.50000000000001,
+        "depth": 0.010802146285639537
+      },
+      {
+        "mod_freq_hz": 15.185185185185185,
+        "period_ms": 65.85365853658537,
+        "depth": 0.008419104191523008
+      },
+      {
+        "mod_freq_hz": 14.444444444444443,
+        "period_ms": 69.23076923076924,
+        "depth": 0.005163808326738535
+      },
+      {
+        "mod_freq_hz": 20.74074074074074,
+        "period_ms": 48.214285714285715,
+        "depth": 0.004402565841859373
+      },
+      {
+        "mod_freq_hz": 1.1111111111111112,
+        "period_ms": 900.0,
+        "depth": 0.0035471825494727957
+      },
+      {
+        "mod_freq_hz": 20.37037037037037,
+        "period_ms": 49.09090909090909,
+        "depth": 0.003422109590417761
+      }
+    ],
+    "snapshot_dominance": {
+      "t=0.2s": {
+        "effective_mode_count_ipr": 34.37398270668047,
+        "top5_energy_share_pct": 24.87157874125474,
+        "top10_energy_share_pct": 43.09743137311292,
+        "top_modes": [
+          {
+            "mode_idx": 86,
+            "freq_hz": 3251.482575078011,
+            "n": 20,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 2.573941517628865,
+            "energy_share_pct": 6.806780446643803
+          },
+          {
+            "mode_idx": 114,
+            "freq_hz": 4420.806393457988,
+            "n": 25,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 2.9701938218015616,
+            "energy_share_pct": 5.042413311250184
+          },
+          {
+            "mode_idx": 148,
+            "freq_hz": 5851.842508059702,
+            "n": 27,
+            "s": 4,
+            "parity": 1,
+            "t60_s": 2.523276496529188,
+            "energy_share_pct": 4.693001697954746
+          },
+          {
+            "mode_idx": 42,
+            "freq_hz": 1404.8079544237273,
+            "n": 13,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.325092159883009,
+            "energy_share_pct": 4.2446337662245455
+          },
+          {
+            "mode_idx": 49,
+            "freq_hz": 1707.7636299949363,
+            "n": 15,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.1376611280649245,
+            "energy_share_pct": 4.0847495191814644
+          },
+          {
+            "mode_idx": 125,
+            "freq_hz": 4935.432331416482,
+            "n": 27,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 3.7880249005537894,
+            "energy_share_pct": 4.080701574375712
+          },
+          {
+            "mode_idx": 73,
+            "freq_hz": 2725.6222156238264,
+            "n": 7,
+            "s": 7,
+            "parity": 1,
+            "t60_s": 3.4432321185230848,
+            "energy_share_pct": 3.6678170370591534
+          },
+          {
+            "mode_idx": 108,
+            "freq_hz": 4191.77390685697,
+            "n": 18,
+            "s": 5,
+            "parity": 1,
+            "t60_s": 2.6265797872910324,
+            "energy_share_pct": 3.5695683532306224
+          }
+        ]
+      },
+      "t=1.5s": {
+        "effective_mode_count_ipr": 14.897283501392748,
+        "top5_energy_share_pct": 49.34407002544324,
+        "top10_energy_share_pct": 72.39305330086036,
+        "top_modes": [
+          {
+            "mode_idx": 19,
+            "freq_hz": 474.0442576206541,
+            "n": 8,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 6.193819944808814,
+            "energy_share_pct": 11.628443950936617
+          },
+          {
+            "mode_idx": 10,
+            "freq_hz": 138.50260179819855,
+            "n": 3,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 11.900115530835656,
+            "energy_share_pct": 11.371595212130206
+          },
+          {
+            "mode_idx": 42,
+            "freq_hz": 1404.8079544237273,
+            "n": 13,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.325092159883009,
+            "energy_share_pct": 11.302065578059139
+          },
+          {
+            "mode_idx": 49,
+            "freq_hz": 1707.7636299949363,
+            "n": 15,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.1376611280649245,
+            "energy_share_pct": 9.011349760631358
+          },
+          {
+            "mode_idx": 125,
+            "freq_hz": 4935.432331416482,
+            "n": 27,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 3.7880249005537894,
+            "energy_share_pct": 6.030615523685923
+          },
+          {
+            "mode_idx": 13,
+            "freq_hz": 252.45142424280488,
+            "n": 5,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 5.48479565505178,
+            "energy_share_pct": 5.420715529423035
+          },
+          {
+            "mode_idx": 54,
+            "freq_hz": 1879.675269051396,
+            "n": 13,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 4.080859497419396,
+            "energy_share_pct": 5.210153721256157
+          },
+          {
+            "mode_idx": 41,
+            "freq_hz": 1389.9002383552163,
+            "n": 5,
+            "s": 5,
+            "parity": 1,
+            "t60_s": 4.07290957679998,
+            "energy_share_pct": 4.461606513678553
+          }
+        ]
+      },
+      "t=2.5s": {
+        "effective_mode_count_ipr": 3.638002705825341,
+        "top5_energy_share_pct": 81.89841741885519,
+        "top10_energy_share_pct": 92.1026342175017,
+        "top_modes": [
+          {
+            "mode_idx": 10,
+            "freq_hz": 138.50260179819855,
+            "n": 3,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 11.900115530835656,
+            "energy_share_pct": 48.364290083053355
+          },
+          {
+            "mode_idx": 19,
+            "freq_hz": 474.0442576206541,
+            "n": 8,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 6.193819944808814,
+            "energy_share_pct": 16.971267866504324
+          },
+          {
+            "mode_idx": 42,
+            "freq_hz": 1404.8079544237273,
+            "n": 13,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.325092159883009,
+            "energy_share_pct": 6.292226644936976
+          },
+          {
+            "mode_idx": 13,
+            "freq_hz": 252.45142424280488,
+            "n": 5,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 5.48479565505178,
+            "energy_share_pct": 5.929575991544071
+          },
+          {
+            "mode_idx": 49,
+            "freq_hz": 1707.7636299949363,
+            "n": 15,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.1376611280649245,
+            "energy_share_pct": 4.341056832816466
+          },
+          {
+            "mode_idx": 54,
+            "freq_hz": 1879.675269051396,
+            "n": 13,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 4.080859497419396,
+            "energy_share_pct": 2.395919616413717
+          },
+          {
+            "mode_idx": 125,
+            "freq_hz": 4935.432331416482,
+            "n": 27,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 3.7880249005537894,
+            "energy_share_pct": 2.1346316817045405
+          },
+          {
+            "mode_idx": 41,
+            "freq_hz": 1389.9002383552163,
+            "n": 5,
+            "s": 5,
+            "parity": 1,
+            "t60_s": 4.07290957679998,
+            "energy_share_pct": 2.0381827994285704
+          }
+        ]
+      },
+      "t=3.5s": {
+        "effective_mode_count_ipr": 1.4703844540197213,
+        "top5_energy_share_pct": 96.46960079661326,
+        "top10_energy_share_pct": 98.63232198349708,
+        "top_modes": [
+          {
+            "mode_idx": 10,
+            "freq_hz": 138.50260179819855,
+            "n": 3,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 11.900115530835656,
+            "energy_share_pct": 81.81323978825806
+          },
+          {
+            "mode_idx": 19,
+            "freq_hz": 474.0442576206541,
+            "n": 8,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 6.193819944808814,
+            "energy_share_pct": 9.85149907189082
+          },
+          {
+            "mode_idx": 13,
+            "freq_hz": 252.45142424280488,
+            "n": 5,
+            "s": 1,
+            "parity": 1,
+            "t60_s": 5.48479565505178,
+            "energy_share_pct": 2.5797998305155194
+          },
+          {
+            "mode_idx": 42,
+            "freq_hz": 1404.8079544237273,
+            "n": 13,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.325092159883009,
+            "energy_share_pct": 1.3933051432397965
+          },
+          {
+            "mode_idx": 49,
+            "freq_hz": 1707.7636299949363,
+            "n": 15,
+            "s": 2,
+            "parity": 1,
+            "t60_s": 4.1376611280649245,
+            "energy_share_pct": 0.8317569627090542
+          },
+          {
+            "mode_idx": 35,
+            "freq_hz": 1100.5569120262894,
+            "n": 8,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 5.099365953554385,
+            "energy_share_pct": 0.5896394067715456
+          },
+          {
+            "mode_idx": 40,
+            "freq_hz": 1329.2419638307736,
+            "n": 7,
+            "s": 4,
+            "parity": 1,
+            "t60_s": 4.391972574632243,
+            "energy_share_pct": 0.46400915491729683
+          },
+          {
+            "mode_idx": 54,
+            "freq_hz": 1879.675269051396,
+            "n": 13,
+            "s": 3,
+            "parity": 1,
+            "t60_s": 4.080859497419396,
+            "energy_share_pct": 0.4382170771623298
+          }
+        ]
+      }
+    }
+  }
+}

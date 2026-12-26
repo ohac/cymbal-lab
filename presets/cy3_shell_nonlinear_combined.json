@@ -1,0 +1,36 @@
+{
+  "name": "cy3_shell_nonlinear_combined",
+  "phase": "CY3",
+  "description": "CY3 combined model built on CY2 C04 variable-thickness Bell+Bow shell (512 total modes): physically derived sparse von Karman + curved-shell modal coupling (SAV integrator, 64 coupled modes), bidirectional Hertz+hysteresis stick contact, and virtual hammering modal-subspace asymmetry perturbation.",
+  "base_shell_preset": "presets/cy2_shell_variable_thickness.json",
+  "nonlinear_coupling": {
+    "n_coupled_modes": 64,
+    "strain_rank": 20,
+    "max_strain_harmonic": 6,
+    "n_radial_basis": 4,
+    "relaxation_factor": 0.70,
+    "include_quadratic": true,
+    "include_cubic": true,
+    "oversample": 2,
+    "physical_impulse_scale": 0.16,
+    "sav_shift_c0": 5.0
+  },
+  "bidirectional_hertz_stick": {
+    "stick_mass_kg": 0.011,
+    "contact_stiffness_base": 280000000.0,
+    "restitution_coeff": 0.62,
+    "max_impact_velocity_m_s": 6.5,
+    "substeps": 4,
+    "max_contact_window_ms": 8.0,
+    "clearance_m": 0.00025
+  },
+  "virtual_hammering_asymmetry": {
+    "num_dimples": 28,
+    "thickness_perturb_std": 0.045,
+    "stiffness_prestress_std": 0.070,
+    "dimple_width_norm": 0.075,
+    "block_size": 48,
+    "max_perturbed_modes": 256,
+    "seed": 1337
+  }
+}

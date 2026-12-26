@@ -1,0 +1,17 @@
+{"timestamp_utc": "2026-12-26T06:21:01+00:00", "stage": "R01_cy3_classic_ride_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 204.32, "peak_rss_mb": 280.65, "render_time_s": 0.075}
+{"timestamp_utc": "2026-12-26T06:21:01+00:00", "stage": "R02_cy4_natural_standard_lingering_restrikes.wav", "status": "completed", "os_threads": 1, "rss_mb": 225.04, "peak_rss_mb": 280.65, "render_time_s": 0.06}
+{"timestamp_utc": "2026-12-26T06:21:01+00:00", "stage": "R03_cy5_bright_ride_jazz_swing.wav", "status": "completed", "os_threads": 1, "rss_mb": 225.04, "peak_rss_mb": 280.65, "render_time_s": 0.068}
+{"timestamp_utc": "2026-12-26T06:21:30+00:00", "stage": "R04_cy5_bright_ride_accented.wav", "status": "completed", "os_threads": 1, "rss_mb": 232.0, "peak_rss_mb": 280.65, "render_time_s": 28.204}
+{"timestamp_utc": "2026-12-26T06:21:30+00:00", "stage": "R05_cy3_classic_standard_lingering_restrikes.wav", "status": "completed", "os_threads": 1, "rss_mb": 227.09, "peak_rss_mb": 280.65, "render_time_s": 0.048}
+{"timestamp_utc": "2026-12-26T06:23:08+00:00", "stage": "K01_crash16_thin_soft_full.wav", "status": "completed", "os_threads": 1, "rss_mb": 191.16, "peak_rss_mb": 228.22, "render_time_s": 15.802}
+{"timestamp_utc": "2026-12-26T06:23:08+00:00", "stage": "K02_crash16_thin_hard_linear.wav", "status": "completed", "os_threads": 1, "rss_mb": 199.45, "peak_rss_mb": 228.22, "render_time_s": 0.026}
+{"timestamp_utc": "2026-12-26T06:23:26+00:00", "stage": "K03_crash16_thin_hard_nonlinear.wav", "status": "completed", "os_threads": 1, "rss_mb": 200.46, "peak_rss_mb": 228.22, "render_time_s": 17.778}
+{"timestamp_utc": "2026-12-26T06:23:46+00:00", "stage": "K04_crash18_medium_hard_nonlinear.wav", "status": "completed", "os_threads": 1, "rss_mb": 202.12, "peak_rss_mb": 228.22, "render_time_s": 19.576}
+{"timestamp_utc": "2026-12-26T06:24:05+00:00", "stage": "K05_crash18_medium_soft_nonlinear.wav", "status": "completed", "os_threads": 1, "rss_mb": 215.2, "peak_rss_mb": 228.22, "render_time_s": 17.704}
+{"timestamp_utc": "2026-12-26T06:24:57+00:00", "stage": "H01_hihat14_closed.wav", "status": "completed", "os_threads": 1, "rss_mb": 199.57, "peak_rss_mb": 201.08, "render_time_s": 3.925}
+{"timestamp_utc": "2026-12-26T06:25:03+00:00", "stage": "H02_hihat14_half_open.wav", "status": "completed", "os_threads": 1, "rss_mb": 199.57, "peak_rss_mb": 201.08, "render_time_s": 6.161}
+{"timestamp_utc": "2026-12-26T06:25:06+00:00", "stage": "H03_hihat14_open.wav", "status": "completed", "os_threads": 1, "rss_mb": 199.57, "peak_rss_mb": 201.08, "render_time_s": 2.105}
+{"timestamp_utc": "2026-12-26T06:25:09+00:00", "stage": "H04_hihat14_pedal_chick.wav", "status": "completed", "os_threads": 1, "rss_mb": 199.57, "peak_rss_mb": 201.08, "render_time_s": 3.447}
+{"timestamp_utc": "2026-12-26T06:25:13+00:00", "stage": "H05_hihat14_open_to_closed_and_choke.wav", "status": "completed", "os_threads": 1, "rss_mb": 199.57, "peak_rss_mb": 201.08, "render_time_s": 3.1}
+{"timestamp_utc": "2026-12-26T06:25:24+00:00", "stage": "H06_hihat14_groove_8th_16th.wav", "status": "completed", "os_threads": 1, "rss_mb": 199.57, "peak_rss_mb": 201.08, "render_time_s": 10.911}
+{"timestamp_utc": "2026-12-26T06:26:54+00:00", "stage": "M01_cy5_cymbal_set_combo.wav", "status": "completed", "os_threads": 1, "rss_mb": 386.78, "peak_rss_mb": 411.1, "elapsed_s": 54.29}

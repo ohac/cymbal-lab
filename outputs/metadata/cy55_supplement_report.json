@@ -1,0 +1,708 @@
+{
+  "version": "0.5.5-cy55",
+  "phase": "CY5.5-supplement",
+  "python_version": "3.14.10",
+  "platform": "Linux-6.18.67-x86_64-with-glibc2.44",
+  "runtime_limits": {
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "blas_build_name": "blas",
+    "used_threadpoolctl": true,
+    "threadpools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "prefix": "libgomp",
+        "num_threads": 1,
+        "filepath": "/nix/store/4xqn7w1bzyqq6sbdwsa2kq6718vj9f6g-gcc-16.2.0-lib/lib/libgomp.so.1.0.0"
+      }
+    ],
+    "openblas_direct_num_threads": null,
+    "os_threads": 1,
+    "rss_mb": 520.93,
+    "peak_rss_mb": 520.93
+  },
+  "sizzle_mode_comparison": [
+    {
+      "mode": "off",
+      "render_time_s": 0.020574280999426264,
+      "centroid_hz": 4824.2,
+      "flux": 0.315,
+      "air_energy_pct": 32.01,
+      "air_t60_s": 2.3573,
+      "total_collisions": 0,
+      "sizzle_direct_rms_ratio": 0.0
+    },
+    {
+      "mode": "noise_only_rivet",
+      "render_time_s": 0.6147,
+      "centroid_hz": 10385.2,
+      "flux": 0.396,
+      "air_energy_pct": 33.07,
+      "air_t60_s": 5.0799,
+      "total_collisions": 0,
+      "sizzle_direct_rms_ratio": 0.35547
+    },
+    {
+      "mode": "stochastic_only_rivet",
+      "render_time_s": 0.761,
+      "centroid_hz": 10303.3,
+      "flux": 0.345,
+      "air_energy_pct": 29.66,
+      "air_t60_s": 3.3429,
+      "total_collisions": 285,
+      "sizzle_direct_rms_ratio": 0.19622
+    },
+    {
+      "mode": "hybrid_rivet",
+      "render_time_s": 0.7811,
+      "centroid_hz": 10571.4,
+      "flux": 0.363,
+      "air_energy_pct": 31.13,
+      "air_t60_s": 3.9902,
+      "total_collisions": 312,
+      "sizzle_direct_rms_ratio": 0.27031
+    },
+    {
+      "mode": "hybrid_chain",
+      "render_time_s": 0.9411,
+      "centroid_hz": 9711.3,
+      "flux": 0.416,
+      "air_energy_pct": 37.02,
+      "air_t60_s": 3.9933,
+      "total_collisions": 810,
+      "sizzle_direct_rms_ratio": 0.55131
+    }
+  ],
+  "wavs": [
+    {
+      "file": "outputs/wav/cy55_supp/S01_ride_cy4_std_drift_only_swing.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S01_ride_cy4_std_drift_only_swing_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Independent OU Modal Drift ONLY (C1, shared=0.0) — CY4 Natural Ride, Jazz Swing (vs R01/R03/R05)",
+      "render_time_s": 1.4695,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.17933078634165864,
+        "peak_dbfs": -14.926902943773817,
+        "rms": 0.023589309112794946,
+        "rms_dbfs": -32.545695572194546,
+        "crest_factor_db": 17.618792628420728,
+        "dc_offset": 8.30302478547926e-09,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4535.430634505224,
+        "attack_spectral_centroid_hz": 4382.969810000679,
+        "wash_spectral_centroid_hz": 3582.7651212873766,
+        "max_rms_env_dbfs": -25.899023566388788
+      },
+      "attack": {
+        "onset_s": 3.0673125,
+        "peak_s": 3.1071875,
+        "attack_onset_to_peak_ms": 39.875,
+        "attack_10_90_ms": 39.6875,
+        "noise_floor_dbfs": -29.932438483297283
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.31892641269026084,
+        "attack_flux": 0.3489362766559923,
+        "tail_flux": 0.32139507049883526,
+        "hi_wash_to_lo_ratio_early": 0.6105327747323999,
+        "hi_early_to_attack_ratio": 1.1837428158483703,
+        "hi_late_to_early_ratio": 0.1615693968716009,
+        "tail_mod_rms_pct": 7.139728999818291,
+        "tail_p95_p5_db": 1.8897852486505258,
+        "tail_max_autocorr_r": 0.441729132477532,
+        "tail_max_autocorr_lag_ms": 70.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1927,
+          "energy_share_pct": 10.0
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.7202,
+          "energy_share_pct": 12.12
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.5723,
+          "energy_share_pct": 18.96
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 3.9903,
+          "energy_share_pct": 52.01
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.2911,
+          "energy_share_pct": 4.13
+        }
+      },
+      "rtf": 0.2091,
+      "stochastic_diagnostics": {
+        "enabled": true,
+        "added_excitation_energy_ratio": 0.0,
+        "direct_noise_rms_ratio": 0.0,
+        "mean_effective_mode_count": 13.3,
+        "all_finite": true,
+        "clipped": false,
+        "seeds": {
+          "instrument_seed": 101,
+          "performance_seed": 202,
+          "noise_seed": 303
+        }
+      }
+    },
+    {
+      "file": "outputs/wav/cy55_supp/S02_ride_cy4_std_drift_only_restrikes.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S02_ride_cy4_std_drift_only_restrikes_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Independent OU Modal Drift ONLY (C1, shared=0.0) — CY4 Natural Ride, Lingering Restrikes (vs R08)",
+      "render_time_s": 1.2327,
+      "basic": {
+        "duration_s": 6.0,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.2564896025939461,
+        "peak_dbfs": -11.818604706762441,
+        "rms": 0.028623313154166018,
+        "rms_dbfs": -30.865601959887393,
+        "crest_factor_db": 19.046997253124957,
+        "dc_offset": -1.2983918322633383e-08,
+        "clipped": false,
+        "global_spectral_centroid_hz": 4743.8355702375375,
+        "attack_spectral_centroid_hz": 5117.126446679001,
+        "wash_spectral_centroid_hz": 3632.6068463339793,
+        "max_rms_env_dbfs": -21.850474914085517
+      },
+      "attack": {
+        "onset_s": 1.5403333333333333,
+        "peak_s": 1.5803333333333334,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 30.229166666666668,
+        "noise_floor_dbfs": -28.785544658859603
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3116869181337379,
+        "attack_flux": 0.40455180508899635,
+        "tail_flux": 0.3108424595302511,
+        "hi_wash_to_lo_ratio_early": 0.6906069198695515,
+        "hi_early_to_attack_ratio": 0.6453422254946551,
+        "hi_late_to_early_ratio": 0.15617608053994095,
+        "tail_mod_rms_pct": 12.855049083533146,
+        "tail_p95_p5_db": 3.5444978333346455,
+        "tail_max_autocorr_r": 0.35469820958047926,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 5.4969,
+          "energy_share_pct": 8.21
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.9428,
+          "energy_share_pct": 7.2
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.8607,
+          "energy_share_pct": 37.49
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.3239,
+          "energy_share_pct": 34.76
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.7127,
+          "energy_share_pct": 7.03
+        }
+      },
+      "rtf": 0.2054,
+      "stochastic_diagnostics": {
+        "enabled": true,
+        "added_excitation_energy_ratio": 0.0,
+        "direct_noise_rms_ratio": 0.0,
+        "mean_effective_mode_count": 22.1,
+        "all_finite": true,
+        "clipped": false,
+        "seeds": {
+          "instrument_seed": 101,
+          "performance_seed": 202,
+          "noise_seed": 303
+        }
+      }
+    },
+    {
+      "file": "outputs/wav/cy55_supp/S03_ride_sizzle_rivet_mild.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S03_ride_sizzle_rivet_mild_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Rivet Sizzle Ride (Weak, 3 rivets) — Bright Ride, Stick Jazz Swing",
+      "render_time_s": 2.1608,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.2550170898548852,
+        "peak_dbfs": -11.86861429085222,
+        "rms": 0.03003116018377571,
+        "rms_dbfs": -30.448557790466666,
+        "crest_factor_db": 18.579943499614444,
+        "dc_offset": -2.2589053972826396e-07,
+        "clipped": false,
+        "global_spectral_centroid_hz": 8174.107545092452,
+        "attack_spectral_centroid_hz": 7379.747221941078,
+        "wash_spectral_centroid_hz": 7247.806285541155,
+        "max_rms_env_dbfs": -23.327785160743684
+      },
+      "attack": {
+        "onset_s": 0.8828125,
+        "peak_s": 0.9228125,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.770833333333336,
+        "noise_floor_dbfs": -28.85755738993714
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.34119197949254515,
+        "attack_flux": 0.3239485117881012,
+        "tail_flux": 0.31892099107042327,
+        "hi_wash_to_lo_ratio_early": 2.13441325460958,
+        "hi_early_to_attack_ratio": 0.980388067724991,
+        "hi_late_to_early_ratio": 1.0215350743178808,
+        "tail_mod_rms_pct": 35.43687460953501,
+        "tail_p95_p5_db": 9.770907999433653,
+        "tail_max_autocorr_r": 0.9073576755544965,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 5.0228,
+          "energy_share_pct": 1.12
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 15.7768,
+          "energy_share_pct": 2.07
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 10.2665,
+          "energy_share_pct": 12.14
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 6.8513,
+          "energy_share_pct": 58.4
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 5.0492,
+          "energy_share_pct": 27.78
+        }
+      },
+      "rtf": 0.3074,
+      "sizzle_diagnostics": {
+        "enabled": true,
+        "sizzle_type": "rivet",
+        "sizzle_mode": "hybrid",
+        "sizzle_amount": 0.4,
+        "contact_count": 3,
+        "passive_damping_1_s": 0.0101,
+        "total_collisions": 508,
+        "sizzle_direct_rms_ratio": 0.13382,
+        "seed": 5580
+      }
+    },
+    {
+      "file": "outputs/wav/cy55_supp/S04_ride_sizzle_rivet_med.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S04_ride_sizzle_rivet_med_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Rivet Sizzle Ride (Medium, 4 rivets) — Bright Ride, Stick Jazz Swing + sustain tail",
+      "render_time_s": 2.2451,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.2659566669888994,
+        "peak_dbfs": -11.503782366676383,
+        "rms": 0.03081004335045251,
+        "rms_dbfs": -30.226153812402462,
+        "crest_factor_db": 18.72237144572608,
+        "dc_offset": -1.7750943633643683e-07,
+        "clipped": false,
+        "global_spectral_centroid_hz": 9297.791632619841,
+        "attack_spectral_centroid_hz": 8295.966802964389,
+        "wash_spectral_centroid_hz": 7959.21512476208,
+        "max_rms_env_dbfs": -23.223332888285036
+      },
+      "attack": {
+        "onset_s": 3.127854166666667,
+        "peak_s": 3.167854166666667,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.770833333333336,
+        "noise_floor_dbfs": -27.507412363455526
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.3875827157613786,
+        "attack_flux": 0.3456547933831712,
+        "tail_flux": 0.39440791384101404,
+        "hi_wash_to_lo_ratio_early": 1.3018702070325336,
+        "hi_early_to_attack_ratio": 0.7244839234927379,
+        "hi_late_to_early_ratio": 0.11669604154637853,
+        "tail_mod_rms_pct": 9.537807827388601,
+        "tail_p95_p5_db": 2.638535870394243,
+        "tail_max_autocorr_r": 0.37414254745842696,
+        "tail_max_autocorr_lag_ms": 75.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.2006,
+          "energy_share_pct": 1.61
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 7.1477,
+          "energy_share_pct": 2.85
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 5.8183,
+          "energy_share_pct": 13.69
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.0632,
+          "energy_share_pct": 50.9
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 4.5755,
+          "energy_share_pct": 29.98
+        }
+      },
+      "rtf": 0.3194,
+      "sizzle_diagnostics": {
+        "enabled": true,
+        "sizzle_type": "rivet",
+        "sizzle_mode": "hybrid",
+        "sizzle_amount": 0.72,
+        "contact_count": 4,
+        "passive_damping_1_s": 0.0285,
+        "total_collisions": 885,
+        "sizzle_direct_rms_ratio": 0.28261,
+        "seed": 5582
+      }
+    },
+    {
+      "file": "outputs/wav/cy55_supp/S05_ride_sizzle_chain.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S05_ride_sizzle_chain_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Chain Sizzle Ride (14-bead draped chain) — Bright Ride, Stick Jazz Swing",
+      "render_time_s": 2.6035,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.2731009774394971,
+        "peak_dbfs": -11.273534909997693,
+        "rms": 0.032129713203502906,
+        "rms_dbfs": -29.86186302067957,
+        "crest_factor_db": 18.588328110681882,
+        "dc_offset": -3.514472615044689e-07,
+        "clipped": false,
+        "global_spectral_centroid_hz": 9151.66683317193,
+        "attack_spectral_centroid_hz": 8270.630537548948,
+        "wash_spectral_centroid_hz": 8305.62312706369,
+        "max_rms_env_dbfs": -23.195198250089575
+      },
+      "attack": {
+        "onset_s": 0.8828125,
+        "peak_s": 0.9228125,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 39.375,
+        "noise_floor_dbfs": -28.314809428231356
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.40626182949070383,
+        "attack_flux": 0.3696664170900276,
+        "tail_flux": 0.38310868549249844,
+        "hi_wash_to_lo_ratio_early": 2.3606212967737505,
+        "hi_early_to_attack_ratio": 0.9855594153096683,
+        "hi_late_to_early_ratio": 1.0482381250453794,
+        "tail_mod_rms_pct": 36.09855388757948,
+        "tail_p95_p5_db": 9.3828796878955,
+        "tail_max_autocorr_r": 0.8899766148925395,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 5.9823,
+          "energy_share_pct": 0.95
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 15.5695,
+          "energy_share_pct": 1.72
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 8.7995,
+          "energy_share_pct": 9.77
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 7.0627,
+          "energy_share_pct": 53.79
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 5.4744,
+          "energy_share_pct": 35.23
+        }
+      },
+      "rtf": 0.3704,
+      "sizzle_diagnostics": {
+        "enabled": true,
+        "sizzle_type": "chain",
+        "sizzle_mode": "hybrid",
+        "sizzle_amount": 0.68,
+        "contact_count": 14,
+        "passive_damping_1_s": 0.1163,
+        "total_collisions": 2332,
+        "sizzle_direct_rms_ratio": 0.48171,
+        "seed": 5584
+      }
+    },
+    {
+      "file": "outputs/wav/cy55_supp/S06_ride_sizzle_brush.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S06_ride_sizzle_brush_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Sizzle Ride (4 rivets) played with Wire Brush (Jazz Swing + Sweeps)",
+      "render_time_s": 2.1701,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.019043554241768214,
+        "peak_dbfs": -34.405039854815925,
+        "rms": 0.001941268561680135,
+        "rms_dbfs": -54.238287573659534,
+        "crest_factor_db": 19.8332477188436,
+        "dc_offset": 6.559011850366022e-10,
+        "clipped": false,
+        "global_spectral_centroid_hz": 10485.749415300432,
+        "attack_spectral_centroid_hz": 10612.874376752998,
+        "wash_spectral_centroid_hz": 9475.141188977115,
+        "max_rms_env_dbfs": -45.11564911448537
+      },
+      "attack": {
+        "onset_s": 1.5724375,
+        "peak_s": 1.6124375,
+        "attack_onset_to_peak_ms": 40.0,
+        "attack_10_90_ms": 8.916666666666666,
+        "noise_floor_dbfs": -52.75012734020795
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.29530514777873357,
+        "attack_flux": 0.37129930519096116,
+        "tail_flux": 0.3411476185728996,
+        "hi_wash_to_lo_ratio_early": 11.141540844934724,
+        "hi_early_to_attack_ratio": 0.6037585156488184,
+        "hi_late_to_early_ratio": 0.9332530111282729,
+        "tail_mod_rms_pct": 72.88116064344571,
+        "tail_p95_p5_db": 15.573640833408927,
+        "tail_max_autocorr_r": 0.9675112206413319,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1953,
+          "energy_share_pct": 0.03
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 12.3281,
+          "energy_share_pct": 0.04
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 6.2821,
+          "energy_share_pct": 2.35
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 5.8141,
+          "energy_share_pct": 24.33
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.8099,
+          "energy_share_pct": 69.01
+        }
+      },
+      "rtf": 0.3088,
+      "brush_diag": {
+        "all_finite": true,
+        "clipped": false,
+        "num_gestures": 16,
+        "num_micro_impacts": 240,
+        "direct_scrape_rms_ratio": 0.18454
+      },
+      "sizzle_diagnostics": {
+        "enabled": true,
+        "sizzle_type": "rivet",
+        "sizzle_mode": "hybrid",
+        "sizzle_amount": 0.72,
+        "contact_count": 4,
+        "passive_damping_1_s": 0.0285,
+        "total_collisions": 46,
+        "sizzle_direct_rms_ratio": 0.0281,
+        "seed": 5586
+      }
+    },
+    {
+      "file": "outputs/wav/cy55_supp/S07_ride_sizzle_mallet.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S07_ride_sizzle_mallet_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Sizzle Ride (4 rivets) played with Soft Felt Mallet (single hits + warm roll swell)",
+      "render_time_s": 1.8896,
+      "basic": {
+        "duration_s": 6.5,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.08047667275557609,
+        "peak_dbfs": -21.886599749581073,
+        "rms": 0.003956854960474646,
+        "rms_dbfs": -48.052997372339085,
+        "crest_factor_db": 26.16639762275801,
+        "dc_offset": 1.3481383331434008e-07,
+        "clipped": false,
+        "global_spectral_centroid_hz": 11286.315070627186,
+        "attack_spectral_centroid_hz": 11218.031828812565,
+        "wash_spectral_centroid_hz": 9694.51856137502,
+        "max_rms_env_dbfs": -36.15961655424143
+      },
+      "attack": {
+        "onset_s": 3.7418958333333334,
+        "peak_s": 3.7818541666666667,
+        "attack_onset_to_peak_ms": 39.958333333333336,
+        "attack_10_90_ms": 39.791666666666664,
+        "noise_floor_dbfs": -47.31478391254004
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.369466191935271,
+        "attack_flux": 0.4788854724260144,
+        "tail_flux": 0.35555109911515204,
+        "hi_wash_to_lo_ratio_early": 0.5034325835832796,
+        "hi_early_to_attack_ratio": 0.5400157174622442,
+        "hi_late_to_early_ratio": 0.06620371592749967,
+        "tail_mod_rms_pct": 12.252069577971815,
+        "tail_p95_p5_db": 3.516734249796678,
+        "tail_max_autocorr_r": 0.6274129565943549,
+        "tail_max_autocorr_lag_ms": 25.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 2.5605,
+          "energy_share_pct": 18.77
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 6.9688,
+          "energy_share_pct": 24.04
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 5.6486,
+          "energy_share_pct": 0.26
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 3.7306,
+          "energy_share_pct": 12.81
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 3.3819,
+          "energy_share_pct": 57.52
+        }
+      },
+      "rtf": 0.2907,
+      "mallet_diag": {
+        "all_finite": true,
+        "clipped": false,
+        "num_events": 29,
+        "mean_contact_ms": 3.902,
+        "mean_peak_force_n": 50.79,
+        "min_force_n": 0.0
+      },
+      "sizzle_diagnostics": {
+        "enabled": true,
+        "sizzle_type": "rivet",
+        "sizzle_mode": "hybrid",
+        "sizzle_amount": 0.4,
+        "contact_count": 3,
+        "passive_damping_1_s": 0.0101,
+        "total_collisions": 316,
+        "sizzle_direct_rms_ratio": 0.9942,
+        "seed": 5588
+      }
+    },
+    {
+      "file": "outputs/wav/cy55_supp/S08_ride_brush_jazz_swing_v2.wav",
+      "normalized_copy": "outputs/wav/cy55_supp/normalized/S08_ride_brush_jazz_swing_v2_norm_-1dBFS.wav",
+      "description": "CY5.5 Supp: Brush Ride Jazz Swing Adjusted Candidate (warmer stiffness=0.40, density=0.88, spread=0.13, scrape=0.30, drift=0.35 vs X05)",
+      "render_time_s": 1.9969,
+      "basic": {
+        "duration_s": 7.028270833333333,
+        "sample_rate": 48000,
+        "all_finite": true,
+        "peak": 0.020584667782652867,
+        "peak_dbfs": -33.7291227543597,
+        "rms": 0.0019790243782844236,
+        "rms_dbfs": -54.070977119518425,
+        "crest_factor_db": 20.341854365158724,
+        "dc_offset": -8.338991708811357e-11,
+        "clipped": false,
+        "global_spectral_centroid_hz": 10494.247600716011,
+        "attack_spectral_centroid_hz": 10373.518688640868,
+        "wash_spectral_centroid_hz": 7406.847202202493,
+        "max_rms_env_dbfs": -45.07409988006608
+      },
+      "attack": {
+        "onset_s": 3.308854166666667,
+        "peak_s": 3.3488333333333333,
+        "attack_onset_to_peak_ms": 39.979166666666664,
+        "attack_10_90_ms": 9.458333333333334,
+        "noise_floor_dbfs": -51.88851916595407
+      },
+      "flux_wash_tail": {
+        "mean_timbral_flux": 0.2767521264139415,
+        "attack_flux": 0.34881698475312334,
+        "tail_flux": 0.2792748472265006,
+        "hi_wash_to_lo_ratio_early": 17.694862512236657,
+        "hi_early_to_attack_ratio": 0.6184393792356152,
+        "hi_late_to_early_ratio": 0.05971300706135902,
+        "tail_mod_rms_pct": 4.4993874497989115,
+        "tail_p95_p5_db": 1.2114269565156655,
+        "tail_max_autocorr_r": 0.2690047079459726,
+        "tail_max_autocorr_lag_ms": 140.0
+      },
+      "macro_bands": {
+        "Low (100-400 Hz)": {
+          "median_t60_s": 0.1637,
+          "energy_share_pct": 0.1
+        },
+        "Low-Mid (400-1.2 kHz)": {
+          "median_t60_s": 5.3858,
+          "energy_share_pct": 0.04
+        },
+        "Mid (1.2-3.5 kHz)": {
+          "median_t60_s": 5.8459,
+          "energy_share_pct": 2.62
+        },
+        "High-Mid (3.5-8 kHz)": {
+          "median_t60_s": 4.2589,
+          "energy_share_pct": 24.41
+        },
+        "Air/Shimmer (8-20 kHz)": {
+          "median_t60_s": 2.2791,
+          "energy_share_pct": 69.6
+        }
+      },
+      "rtf": 0.2841,
+      "brush_diag": {
+        "all_finite": true,
+        "clipped": false,
+        "num_gestures": 16,
+        "num_micro_impacts": 240,
+        "direct_scrape_rms_ratio": 0.18085
+      }
+    }
+  ],
+  "any_clipped": false,
+  "any_nonfinite": false,
+  "total_wav_count": 8,
+  "plot_files": [
+    "outputs/plots/cy55_supp/cy55_supp_overview_chain_sizzle.png",
+    "outputs/plots/cy55_supp/cy55_supp_overview_rivet_sizzle.png",
+    "outputs/plots/cy55_supp/cy55_supp_sizzle_and_brush.png"
+  ],
+  "run_elapsed_s": 28.03
+}
