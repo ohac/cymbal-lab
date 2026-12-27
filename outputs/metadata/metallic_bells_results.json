@@ -1,0 +1,52 @@
+{
+  "sample_rate": 48000,
+  "cases": {
+    "BX01_boxing_bell_single.wav": {
+      "duration_s": 5.0,
+      "peak_dbfs": -3.9,
+      "rms_dbfs": -28.74,
+      "centroid_hz": 2124.0,
+      "mode_count": 18,
+      "sha256": "5c3a26cc07c8c45b2c39ef86dc567f569fb07ac7f963839ddda154ce52b3b181"
+    },
+    "BX02_boxing_bell_round_start.wav": {
+      "duration_s": 6.5,
+      "peak_dbfs": -2.55,
+      "rms_dbfs": -26.18,
+      "centroid_hz": 3169.0,
+      "mode_count": 18,
+      "sha256": "72042005764f22bd01796c84d063cae55e4c9f2df8dbe084ef0b5ec24ceeab14"
+    },
+    "CW01_cowbell_pattern.wav": {
+      "duration_s": 2.8,
+      "peak_dbfs": -2.84,
+      "rms_dbfs": -26.61,
+      "centroid_hz": 1680.0,
+      "mode_count": 16,
+      "sha256": "1fa194dd1bb98e967b8d01e6c255f3cce2c751a525cc93bee7270f06fba48972"
+    },
+    "TR01_triangle_single_and_hits.wav": {
+      "duration_s": 7.0,
+      "peak_dbfs": -3.59,
+      "rms_dbfs": -23.38,
+      "centroid_hz": 6363.0,
+      "mode_count": 12,
+      "sha256": "d8ddd5696093fe3b2697a05ad676a68fab8241335ef848aa01a7421b6afd1874"
+    },
+    "SB01_singing_bowl_struck.wav": {
+      "duration_s": 18.0,
+      "peak_dbfs": -3.89,
+      "rms_dbfs": -20.23,
+      "centroid_hz": 463.0,
+      "mode_count": 10,
+      "sha256": "0be668d8777e8b603f5f80e05393df1ddb6885dc5435aa4485e10ee7e3f55e2d"
+    },
+    "AG01_agogo_pattern.wav": {
+      "duration_s": 4.2,
+      "peak_dbfs": -6.27,
+      "rms_dbfs": -22.18,
+      "centroid_hz": 2484.0,
+      "sha256": "fd56371aa3d9893f5596094dadf1aba29188fa22f5135e9e15c9e6284b50a910"
+    }
+  }
+}

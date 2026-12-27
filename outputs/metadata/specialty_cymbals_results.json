@@ -1,0 +1,139 @@
+{
+  "sample_rate": 48000,
+  "cases": {
+    "SP01_splash_8_thin.wav": {
+      "duration_s": 2.5,
+      "peak_dbfs": -3.98,
+      "rms_dbfs": -33.3,
+      "centroid_early_hz": 7297.0,
+      "band_pct_early": {
+        "40-250": 0.0,
+        "250-800": 4.3,
+        "800-2000": 29.4,
+        "2000-5000": 32.8,
+        "5000-12000": 25.1
+      },
+      "est_t60_s": 1.15,
+      "mode_count": 160,
+      "trash_noise": true,
+      "sha256": "fded49ca997c2b7a2926acf28c85f60552d9ffb1c76b245023fcf33fda1e32a7"
+    },
+    "SP02_splash_10_dark.wav": {
+      "duration_s": 3.0,
+      "peak_dbfs": -3.94,
+      "rms_dbfs": -33.62,
+      "centroid_early_hz": 6172.0,
+      "band_pct_early": {
+        "40-250": 0.0,
+        "250-800": 4.3,
+        "800-2000": 35.0,
+        "2000-5000": 37.1,
+        "5000-12000": 21.4
+      },
+      "est_t60_s": 1.58,
+      "mode_count": 190,
+      "trash_noise": true,
+      "sha256": "18991e939bd3411bc811d6e4fbd29df5d209c57d14e8fc23b3d88d7c6f15ed73"
+    },
+    "CH01_china_18_trash.wav": {
+      "duration_s": 5.0,
+      "peak_dbfs": -3.86,
+      "rms_dbfs": -32.45,
+      "centroid_early_hz": 3833.0,
+      "band_pct_early": {
+        "40-250": 0.0,
+        "250-800": 0.0,
+        "800-2000": 43.5,
+        "2000-5000": 34.6,
+        "5000-12000": 21.8
+      },
+      "est_t60_s": 2.81,
+      "mode_count": 220,
+      "trash_noise": true,
+      "sha256": "f0db23631723a31865c5d14365bb59f24aa38390e1f596193191e56ec78d4306"
+    },
+    "CH02_china_18_modal_only.wav": {
+      "duration_s": 5.0,
+      "peak_dbfs": -3.96,
+      "rms_dbfs": -36.47,
+      "centroid_early_hz": 1781.0,
+      "band_pct_early": {
+        "40-250": 0.0,
+        "250-800": 0.0,
+        "800-2000": 84.4,
+        "2000-5000": 15.5,
+        "5000-12000": 0.0
+      },
+      "est_t60_s": 3.19,
+      "mode_count": 220,
+      "trash_noise": false,
+      "sha256": "d8abe0489c712801c87a9fd9f57345999f09cbb81066d1c99159dea6758212bf"
+    },
+    "CH03_china_14_mini.wav": {
+      "duration_s": 3.5,
+      "peak_dbfs": -3.92,
+      "rms_dbfs": -31.8,
+      "centroid_early_hz": 4998.0,
+      "band_pct_early": {
+        "40-250": 0.0,
+        "250-800": 0.0,
+        "800-2000": 33.8,
+        "2000-5000": 34.5,
+        "5000-12000": 31.7
+      },
+      "est_t60_s": 1.79,
+      "mode_count": 190,
+      "trash_noise": true,
+      "sha256": "6fe876bc9dc9c050e38add944bec9703698a1ffab57b733f8d828fa140fc5e25"
+    },
+    "GN01_gong_24_dark.wav": {
+      "duration_s": 22.0,
+      "peak_dbfs": -3.83,
+      "rms_dbfs": -24.31,
+      "centroid_early_hz": 197.0,
+      "band_pct_early": {
+        "40-250": 99.8,
+        "250-800": 0.1,
+        "800-2000": 0.0,
+        "2000-5000": 0.0,
+        "5000-12000": 0.0
+      },
+      "est_t60_s": 21.27,
+      "mode_count": 20,
+      "trash_noise": true,
+      "sha256": "c753037b26a2400d064de564405446d6f6d4a13c9379d655328a700ccb6b4c7f"
+    },
+    "AC01_accent_6_bell.wav": {
+      "duration_s": 8.0,
+      "peak_dbfs": -4.16,
+      "rms_dbfs": -30.34,
+      "centroid_early_hz": 3697.0,
+      "band_pct_early": {
+        "40-250": 0.0,
+        "250-800": 0.0,
+        "800-2000": 38.4,
+        "2000-5000": 60.3,
+        "5000-12000": 1.3
+      },
+      "est_t60_s": 5.38,
+      "mode_count": 50,
+      "trash_noise": true,
+      "sha256": "bf6243966108cd4039bbbbe64690900f15d40d66561be9e9963a0db725d63ebb"
+    },
+    "FX01_specialty_sequence.wav": {
+      "duration_s": 9.0,
+      "peak_dbfs": -7.6,
+      "rms_dbfs": -31.53,
+      "centroid_early_hz": 7112.0,
+      "band_pct_early": {
+        "40-250": 0.0,
+        "250-800": 4.0,
+        "800-2000": 28.0,
+        "2000-5000": 33.7,
+        "5000-12000": 25.8
+      },
+      "est_t60_s": 25.14,
+      "sha256": "e41dc5fa4157202268e83ec2bbef4292243fff5f911cedf362715ddc8d981009"
+    }
+  }
+}

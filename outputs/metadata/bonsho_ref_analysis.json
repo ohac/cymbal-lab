@@ -1,0 +1,462 @@
+{
+  "source": {
+    "file": "Bonsyou5599.ogg",
+    "wikimedia_page": "https://commons.wikimedia.org/wiki/File:Bonsyou5599.ogg",
+    "bell": "Chomei-ji temple bell (長命寺 梵鐘), Omihachiman, Shiga, Japan",
+    "artist": "Jnn",
+    "license_note": "CC BY 2.1 jp / Wikimedia Commons (analysis/calibration only; not redistributed)"
+  },
+  "signal": {
+    "sample_rate": 11024,
+    "duration_s": 29.864,
+    "raw_dc_offset": -0.18159,
+    "peak_dbfs": -10.04,
+    "rms_dbfs": -23.57,
+    "onset_s": 0.017,
+    "noise_floor_source": "last_1s",
+    "noise_floor_dbfs": -36.48
+  },
+  "hum_reference_hz": 144.385,
+  "fundamental_beat": {
+    "t60_s": null,
+    "slope_db_s": 0.413,
+    "depth_p95_p05_db": 24.02,
+    "autocorr_peak_period_s": 0.5,
+    "autocorr_peak_val": 0.739,
+    "implied_beat_hz": 2.0
+  },
+  "attack": {
+    "attack_80ms_rms_db": -42.12,
+    "attack_80ms_centroid_hz": 1370.0,
+    "tail_1_3s_rms_db": -23.41,
+    "tail_1_3s_centroid_hz": 1233.7,
+    "attack_to_tail_rms_db": -18.71
+  },
+  "bands": [
+    {
+      "band_hz": [
+        112.6203,
+        180.48125
+      ],
+      "peak_db": -19.94,
+      "slope_db_s": -0.646,
+      "t60_s": 92.83,
+      "beat_depth_db": null,
+      "beat_rate_hz": null
+    },
+    {
+      "band_hz": [
+        120.0,
+        260.0
+      ],
+      "peak_db": -20.03,
+      "slope_db_s": -0.647,
+      "t60_s": 92.79,
+      "beat_depth_db": null,
+      "beat_rate_hz": null
+    },
+    {
+      "band_hz": [
+        260.0,
+        520.0
+      ],
+      "t60_s": null,
+      "peak_db": -44.27
+    },
+    {
+      "band_hz": [
+        520.0,
+        1000.0
+      ],
+      "t60_s": null,
+      "peak_db": -37.63
+    },
+    {
+      "band_hz": [
+        1000.0,
+        2000.0
+      ],
+      "t60_s": null,
+      "peak_db": -36.14
+    },
+    {
+      "band_hz": [
+        2000.0,
+        4500.0
+      ],
+      "t60_s": null,
+      "peak_db": -45.14
+    }
+  ],
+  "doublets": [
+    {
+      "f1_hz": 143.926,
+      "f2_hz": 144.385,
+      "df_hz": 0.459,
+      "period_s": 2.18,
+      "rel_db": [
+        -32.61,
+        -19.89
+      ]
+    },
+    {
+      "f1_hz": 144.385,
+      "f2_hz": 145.037,
+      "df_hz": 0.652,
+      "period_s": 1.53,
+      "rel_db": [
+        -19.89,
+        -33.36
+      ]
+    },
+    {
+      "f1_hz": 145.037,
+      "f2_hz": 145.491,
+      "df_hz": 0.454,
+      "period_s": 2.2,
+      "rel_db": [
+        -33.36,
+        -35.74
+      ]
+    },
+    {
+      "f1_hz": 145.491,
+      "f2_hz": 145.866,
+      "df_hz": 0.375,
+      "period_s": 2.67,
+      "rel_db": [
+        -35.74,
+        -19.99
+      ]
+    },
+    {
+      "f1_hz": 145.866,
+      "f2_hz": 146.432,
+      "df_hz": 0.566,
+      "period_s": 1.77,
+      "rel_db": [
+        -19.99,
+        0.0
+      ]
+    },
+    {
+      "f1_hz": 146.432,
+      "f2_hz": 147.029,
+      "df_hz": 0.597,
+      "period_s": 1.68,
+      "rel_db": [
+        0.0,
+        -21.51
+      ]
+    },
+    {
+      "f1_hz": 147.029,
+      "f2_hz": 147.83,
+      "df_hz": 0.801,
+      "period_s": 1.25,
+      "rel_db": [
+        -21.51,
+        -19.57
+      ]
+    },
+    {
+      "f1_hz": 147.83,
+      "f2_hz": 148.461,
+      "df_hz": 0.631,
+      "period_s": 1.58,
+      "rel_db": [
+        -19.57,
+        -3.11
+      ]
+    },
+    {
+      "f1_hz": 148.461,
+      "f2_hz": 149.032,
+      "df_hz": 0.571,
+      "period_s": 1.75,
+      "rel_db": [
+        -3.11,
+        -19.15
+      ]
+    },
+    {
+      "f1_hz": 149.032,
+      "f2_hz": 149.869,
+      "df_hz": 0.837,
+      "period_s": 1.19,
+      "rel_db": [
+        -19.15,
+        -35.25
+      ]
+    },
+    {
+      "f1_hz": 149.869,
+      "f2_hz": 150.376,
+      "df_hz": 0.507,
+      "period_s": 1.97,
+      "rel_db": [
+        -35.25,
+        -22.72
+      ]
+    }
+  ],
+  "peaks_full_sustain": [
+    {
+      "freq_hz": 40.494,
+      "rel_db": -40.85,
+      "ratio_to_hum": 0.28
+    },
+    {
+      "freq_hz": 41.794,
+      "rel_db": -41.4,
+      "ratio_to_hum": 0.289
+    },
+    {
+      "freq_hz": 45.314,
+      "rel_db": -41.65,
+      "ratio_to_hum": 0.314
+    },
+    {
+      "freq_hz": 46.092,
+      "rel_db": -38.33,
+      "ratio_to_hum": 0.319
+    },
+    {
+      "freq_hz": 140.217,
+      "rel_db": -41.08,
+      "ratio_to_hum": 0.971
+    },
+    {
+      "freq_hz": 141.886,
+      "rel_db": -38.33,
+      "ratio_to_hum": 0.983
+    },
+    {
+      "freq_hz": 142.404,
+      "rel_db": -34.79,
+      "ratio_to_hum": 0.986
+    },
+    {
+      "freq_hz": 143.048,
+      "rel_db": -39.31,
+      "ratio_to_hum": 0.991
+    },
+    {
+      "freq_hz": 143.926,
+      "rel_db": -32.61,
+      "ratio_to_hum": 0.997
+    },
+    {
+      "freq_hz": 144.385,
+      "rel_db": -19.89,
+      "ratio_to_hum": 1.0
+    },
+    {
+      "freq_hz": 145.037,
+      "rel_db": -33.36,
+      "ratio_to_hum": 1.005
+    },
+    {
+      "freq_hz": 145.491,
+      "rel_db": -35.74,
+      "ratio_to_hum": 1.008
+    },
+    {
+      "freq_hz": 145.866,
+      "rel_db": -19.99,
+      "ratio_to_hum": 1.01
+    },
+    {
+      "freq_hz": 146.432,
+      "rel_db": 0.0,
+      "ratio_to_hum": 1.014
+    },
+    {
+      "freq_hz": 147.029,
+      "rel_db": -21.51,
+      "ratio_to_hum": 1.018
+    },
+    {
+      "freq_hz": 147.83,
+      "rel_db": -19.57,
+      "ratio_to_hum": 1.024
+    },
+    {
+      "freq_hz": 148.461,
+      "rel_db": -3.11,
+      "ratio_to_hum": 1.028
+    },
+    {
+      "freq_hz": 149.032,
+      "rel_db": -19.15,
+      "ratio_to_hum": 1.032
+    },
+    {
+      "freq_hz": 149.869,
+      "rel_db": -35.25,
+      "ratio_to_hum": 1.038
+    },
+    {
+      "freq_hz": 150.376,
+      "rel_db": -22.72,
+      "ratio_to_hum": 1.041
+    },
+    {
+      "freq_hz": 151.752,
+      "rel_db": -39.81,
+      "ratio_to_hum": 1.051
+    },
+    {
+      "freq_hz": 152.369,
+      "rel_db": -34.76,
+      "ratio_to_hum": 1.055
+    },
+    {
+      "freq_hz": 152.83,
+      "rel_db": -38.54,
+      "ratio_to_hum": 1.058
+    },
+    {
+      "freq_hz": 154.377,
+      "rel_db": -39.82,
+      "ratio_to_hum": 1.069
+    },
+    {
+      "freq_hz": 197.99,
+      "rel_db": -41.1,
+      "ratio_to_hum": 1.371
+    },
+    {
+      "freq_hz": 342.329,
+      "rel_db": -40.17,
+      "ratio_to_hum": 2.371
+    },
+    {
+      "freq_hz": 344.323,
+      "rel_db": -29.19,
+      "ratio_to_hum": 2.385
+    },
+    {
+      "freq_hz": 345.196,
+      "rel_db": -41.77,
+      "ratio_to_hum": 2.391
+    },
+    {
+      "freq_hz": 345.857,
+      "rel_db": -36.38,
+      "ratio_to_hum": 2.395
+    },
+    {
+      "freq_hz": 346.339,
+      "rel_db": -15.03,
+      "ratio_to_hum": 2.399
+    },
+    {
+      "freq_hz": 347.149,
+      "rel_db": -38.99,
+      "ratio_to_hum": 2.404
+    },
+    {
+      "freq_hz": 348.349,
+      "rel_db": -28.95,
+      "ratio_to_hum": 2.413
+    },
+    {
+      "freq_hz": 348.81,
+      "rel_db": -39.51,
+      "ratio_to_hum": 2.416
+    },
+    {
+      "freq_hz": 350.332,
+      "rel_db": -38.6,
+      "ratio_to_hum": 2.426
+    },
+    {
+      "freq_hz": 473.351,
+      "rel_db": -36.05,
+      "ratio_to_hum": 3.278
+    }
+  ],
+  "peaks_early_sustain": [
+    {
+      "freq_hz": 144.286,
+      "rel_db": -23.44
+    },
+    {
+      "freq_hz": 146.327,
+      "rel_db": -2.39
+    },
+    {
+      "freq_hz": 146.86,
+      "rel_db": -16.06
+    },
+    {
+      "freq_hz": 148.33,
+      "rel_db": -4.61
+    },
+    {
+      "freq_hz": 148.834,
+      "rel_db": -23.95
+    },
+    {
+      "freq_hz": 150.341,
+      "rel_db": -25.1
+    },
+    {
+      "freq_hz": 342.07,
+      "rel_db": -28.57
+    },
+    {
+      "freq_hz": 342.456,
+      "rel_db": -25.38
+    },
+    {
+      "freq_hz": 343.229,
+      "rel_db": -26.47
+    },
+    {
+      "freq_hz": 343.963,
+      "rel_db": -13.63
+    },
+    {
+      "freq_hz": 344.372,
+      "rel_db": -17.07
+    },
+    {
+      "freq_hz": 345.632,
+      "rel_db": -14.01
+    },
+    {
+      "freq_hz": 346.322,
+      "rel_db": 0.0
+    },
+    {
+      "freq_hz": 347.939,
+      "rel_db": -24.12
+    },
+    {
+      "freq_hz": 348.363,
+      "rel_db": -15.84
+    },
+    {
+      "freq_hz": 348.963,
+      "rel_db": -23.97
+    },
+    {
+      "freq_hz": 350.159,
+      "rel_db": -27.78
+    },
+    {
+      "freq_hz": 423.792,
+      "rel_db": -16.42
+    },
+    {
+      "freq_hz": 425.095,
+      "rel_db": -27.71
+    },
+    {
+      "freq_hz": 426.588,
+      "rel_db": -27.67
+    }
+  ]
+}

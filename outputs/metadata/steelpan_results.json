@@ -1,0 +1,53 @@
+{
+  "sample_rate": 48000,
+  "cases": {
+    "ST01_steelpan_tenor_scale.wav": {
+      "duration_s": 6.0,
+      "peak_dbfs": -1.36,
+      "rms_dbfs": -15.3,
+      "sha256": "39f850790e7cfc3c0d6e71bc0e25938c10e0c01154bfcfeaf722095f73d9c855"
+    },
+    "ST02_steelpan_calypso_phrase.wav": {
+      "duration_s": 7.5,
+      "peak_dbfs": -0.54,
+      "rms_dbfs": -18.86,
+      "sha256": "b7a01d92be5cf69d96a0f8f84fa19dd64cf5739e09a8ffe74fad71534d1561a9"
+    },
+    "ST03_steelpan_double_second_warm.wav": {
+      "duration_s": 6.8,
+      "peak_dbfs": -0.54,
+      "rms_dbfs": -16.2,
+      "sha256": "823c65fd52e73d3f40d1adfc4c5f41c1ce53f19e9d1781adb8743117e05c40a1"
+    },
+    "ST04_steelpan_single_c5_soft_hard.wav": {
+      "duration_s": 6.2,
+      "peak_dbfs": -2.29,
+      "rms_dbfs": -20.47,
+      "sha256": "896bda2aa247e9160740b48b62eabac7d604b26702d1ee15090f8b02d5cadd93"
+    },
+    "ST05_steelpan_complex_mid_calypso.wav": {
+      "duration_s": 7.5,
+      "peak_dbfs": -0.54,
+      "rms_dbfs": -19.35,
+      "sha256": "29b0c425dda39e4518d38cedd55a2464a1abafc090171f2238c75e3b39685e09"
+    },
+    "ST06_steelpan_complex_high_calypso.wav": {
+      "duration_s": 7.5,
+      "peak_dbfs": -0.54,
+      "rms_dbfs": -20.38,
+      "sha256": "fe995e528e25ed4943c20057aa289ec53cbb433c9e328abfb9b82d6c6cc58a4c"
+    },
+    "ST07_steelpan_ultra_complex_calypso.wav": {
+      "duration_s": 7.5,
+      "peak_dbfs": -0.54,
+      "rms_dbfs": -20.79,
+      "sha256": "35b8f06eaa35c884bf460b4dba3bc55bf775745783a981b65a2f566162db4f50"
+    },
+    "ST08_steelpan_max_oildrum_calypso.wav": {
+      "duration_s": 7.5,
+      "peak_dbfs": -0.54,
+      "rms_dbfs": -21.36,
+      "sha256": "75a2843c1ad13cb2a80d1bc2aeae03d223729eddf62c9159777854b9946ed25a"
+    }
+  }
+}

@@ -11,6 +11,7 @@ venv/
 /outputs/wav/
 /outputs/cache/
 /outputs/plots/
+/outputs/reference/
 
 # Temporary / editor files
 *.tmp
